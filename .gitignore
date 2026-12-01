@@ -1,0 +1,6 @@
+__pycache__/
+.vercel/
+.DS_Store
+# peta mentah (besar)
+data/*.geojson
+output_percobaan3/

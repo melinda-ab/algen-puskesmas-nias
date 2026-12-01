@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faskes Nias Terpadu</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map"></div>
+
+  <aside class="card panel">
+    <header>
+      <span class="logo" data-icon="logo"></span>
+      <div><h1>FASKES NIAS TERPADU</h1><p>Simulasi Cakupan Puskesmas, Desa &amp; Populasi</p></div>
+      <button type="button" class="lipat" data-icon="bawah" aria-label="Lipat atau buka panel" aria-expanded="true"></button>
+    </header>
+
+    <div class="isi">
+
+    <form id="form">
+      <div class="tabs">
+        <button type="button" data-mode="anggaran">Anggaran Pembangunan</button>
+        <button type="button" data-mode="jumlah" class="aktif">Jumlah Puskesmas</button>
+      </div>
+      <label id="label" for="nilai"></label>
+      <div class="stepper">
+        <button type="button" class="soft" data-step="-1" data-icon="minus" aria-label="Kurangi"></button>
+        <input id="nilai" inputmode="numeric" autocomplete="off" enterkeyhint="go">
+        <button type="button" class="soft" data-step="1" data-icon="plus" aria-label="Tambah"></button>
+      </div>
+      <label>Pilihan Cepat</label>
+      <div id="cepat"></div>
+      <label>Radius Layanan</label>
+      <div class="tabs">
+        <button type="button" data-radius="3" class="aktif">3 km</button>
+        <button type="button" data-radius="5">5 km</button>
+      </div>
+      <small id="info"></small>
+      <button id="mulai" class="primary">Mulai Analisis</button>
+    </form>
+
+    <section id="hasil" hidden></section>
+    </div>
+  </aside>
+
+  <nav class="kontrol">
+    <button id="zoomIn" data-icon="plus" aria-label="Perbesar"></button>
+    <button id="zoomOut" data-icon="minus" aria-label="Perkecil"></button>
+    <button id="ulang" class="primary" data-icon="repeat" aria-label="Analisis ulang" title="Analisis ulang" hidden></button>
+  </nav>
+
+  <div class="card legenda">
+    <header>
+      <h2>Legenda</h2>
+      <button type="button" class="lipat" data-icon="bawah" aria-label="Lipat atau buka legenda" aria-expanded="true"></button>
+    </header>
+    <div class="isi">
+    <b>Warna Peta</b>
+    <div class="layer">
+      <button data-layer="layanan" hidden>Layanan</button>
+      <button data-layer="kecamatan" class="aktif">Kecamatan</button>
+      <button data-layer="elevasi">Elevasi</button>
+      <button data-layer="lereng">Kemiringan</button>
+    </div>
+    <ul id="warna"></ul>
+    <div id="opsiRadius" hidden>
+      <label><input type="checkbox" id="cekRadius" checked> Tampilkan radius &amp; garis layanan</label>
+      <p>Lingkaran = jarak garis lurus. Layanan dihitung dari jarak efektif (dikoreksi lereng), jadi desa di dalam lingkaran bisa saja tidak terlayani.</p>
+    </div>
+    <b>Simbol</b>
+    <ul id="simbol"></ul>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
