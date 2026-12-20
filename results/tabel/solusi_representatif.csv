@@ -1,0 +1,13 @@
+Model,S (km),Solusi,Puskesmas baru,Cakupan (jiwa),Cakupan (%),Rata-rata jarak (km),Biaya (Rp miliar),Anggaran (Rp miliar),Sisa anggaran (Rp miliar),Anggaran terpakai (%)
+Datar,3,A (Cakupan Maks),12,119963,80.68,1.634,48.0,50.0,2.0,96.0
+Datar,3,K (Kompromi),12,102042,68.63,1.29,48.0,50.0,2.0,96.0
+Datar,3,B (Jarak Minimal),12,75927,51.06,1.042,48.0,50.0,2.0,96.0
+Datar,5,A (Cakupan Maks),12,148694,100.0,2.001,48.0,50.0,2.0,96.0
+Datar,5,K (Kompromi),12,132731,89.26,1.819,48.0,50.0,2.0,96.0
+Datar,5,B (Jarak Minimal),12,110912,74.59,1.72,48.0,50.0,2.0,96.0
+Topografi,3,A (Cakupan Maks),12,111452,74.95,1.657,48.0,50.0,2.0,96.0
+Topografi,3,K (Kompromi),12,96302,64.77,1.33,48.0,50.0,2.0,96.0
+Topografi,3,B (Jarak Minimal),12,68895,46.33,1.103,48.0,50.0,2.0,96.0
+Topografi,5,A (Cakupan Maks),12,148694,100.0,2.149,48.0,50.0,2.0,96.0
+Topografi,5,K (Kompromi),12,134434,90.41,1.928,48.0,50.0,2.0,96.0
+Topografi,5,B (Jarak Minimal),12,110717,74.46,1.814,48.0,50.0,2.0,96.0

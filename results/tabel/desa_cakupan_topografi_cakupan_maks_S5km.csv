@@ -1,0 +1,171 @@
+id,nama,kecamatan,populasi,terlayani,puskesmas_id,puskesmas,jenis_puskesmas,jarak_eff_km
+12.04.05.2001,Ononamolo I Bot,Hiliduho,638.0,ya,12.04.05.2030,Hiliduho,lama,3.87
+12.04.05.2021,Dima,Hiliduho,636.0,ya,12.04.05.2030,Hiliduho,lama,3.17
+12.04.05.2022,Sinarikhi,Hiliduho,893.0,ya,12.04.05.2030,Hiliduho,lama,2.74
+12.04.05.2023,Ombolata Salo'o,Hiliduho,436.0,ya,12.04.05.2030,Hiliduho,lama,3.74
+12.04.05.2024,Sisobalauru,Hiliduho,583.0,ya,12.04.21.2012,Ononamolo Talafu,baru,3.17
+12.04.05.2025,Tuhegafoa II,Hiliduho,642.0,ya,12.04.21.2012,Ononamolo Talafu,baru,2.39
+12.04.05.2027,Fadoro Lauru,Hiliduho,1190.0,ya,12.04.05.2030,Hiliduho,lama,1.88
+12.04.05.2028,Lasara Tanose'o,Hiliduho,661.0,ya,12.04.05.2030,Hiliduho,lama,3.0
+12.04.05.2030,Hiliduho,Hiliduho,395.0,ya,12.04.05.2030,Hiliduho,lama,0.0
+12.04.05.2031,Hiligodu Tanose'o,Hiliduho,645.0,ya,12.04.05.2030,Hiliduho,lama,1.71
+12.04.05.2032,Sisobahili I Tanose'o,Hiliduho,820.0,ya,12.04.05.2030,Hiliduho,lama,2.05
+12.04.05.2033,Onozitolidulu,Hiliduho,188.0,ya,12.04.20.2007,Dahadano Botombawo,lama,3.56
+12.04.05.2034,Mazingo Tanose'o,Hiliduho,929.0,ya,12.04.05.2030,Hiliduho,lama,2.87
+12.04.05.2040,Onowaembo Hiligara,Hiliduho,364.0,ya,12.04.05.2030,Hiliduho,lama,2.83
+12.04.05.2041,Silimabanua,Hiliduho,485.0,ya,12.04.21.2012,Ononamolo Talafu,baru,3.88
+12.04.05.2042,Ombolata Sisarahili,Hiliduho,381.0,ya,12.04.21.2012,Ononamolo Talafu,baru,4.81
+12.04.06.2006,Hiliotalua,Gido,1052.0,ya,12.04.06.2006,Hiliotalua,baru,0.0
+12.04.06.2008,Akhelauwe,Gido,617.0,ya,12.04.06.2006,Hiliotalua,baru,3.05
+12.04.06.2016,Hilisebua,Gido,1506.0,ya,12.04.06.2016,Hilisebua,baru,0.0
+12.04.06.2017,Somi,Gido,2142.0,ya,12.04.06.2016,Hilisebua,baru,2.45
+12.04.06.2018,Sirete,Gido,973.0,ya,12.04.06.2028,Soewe,baru,2.06
+12.04.06.2019,Hiliweto Gido,Gido,2333.0,ya,12.04.06.2019,Hiliweto Gido,lama,0.0
+12.04.06.2020,Loloana'a Gido,Gido,400.0,ya,12.04.06.2054,Hilizoi,baru,1.89
+12.04.06.2022,Sisobahili,Gido,1034.0,ya,12.04.06.2054,Hilizoi,baru,2.2
+12.04.06.2023,Lahemo,Gido,1117.0,ya,12.04.06.2019,Hiliweto Gido,lama,1.97
+12.04.06.2024,Ladea,Gido,569.0,ya,12.04.06.2028,Soewe,baru,3.08
+12.04.06.2027,Umbu,Gido,893.0,ya,12.04.06.2028,Soewe,baru,1.02
+12.04.06.2028,Soewe,Gido,1615.0,ya,12.04.06.2028,Soewe,baru,0.0
+12.04.06.2029,Lolozasai,Gido,1260.0,ya,12.04.06.2028,Soewe,baru,0.89
+12.04.06.2030,Lasara Idanoi,Gido,1885.0,ya,12.04.06.2028,Soewe,baru,2.99
+12.04.06.2050,Lasela,Gido,722.0,ya,12.04.06.2016,Hilisebua,baru,4.52
+12.04.06.2051,Ladea Orahua,Gido,932.0,ya,12.04.06.2016,Hilisebua,baru,2.85
+12.04.06.2052,Tulumbaho Salo'o,Gido,753.0,ya,12.04.10.2025,Biouti,baru,4.87
+12.04.06.2053,Nifalo'olauru,Gido,597.0,ya,12.04.06.2054,Hilizoi,baru,3.51
+12.04.06.2054,Hilizoi,Gido,1378.0,ya,12.04.06.2054,Hilizoi,baru,0.0
+12.04.06.2055,Somi Botogo'o,Gido,1306.0,ya,12.04.06.2016,Hilisebua,baru,3.88
+12.04.06.2056,Olindrawa Sisarahili,Gido,1170.0,ya,12.04.06.2019,Hiliweto Gido,lama,2.26
+12.04.10.2005,Hilimoasio,Idanogawo,795.0,ya,12.04.10.2017,Ahedano,lama,4.18
+12.04.10.2006,Tetegeona'ai,Idanogawo,773.0,ya,12.04.11.2009,Sitolubanua,baru,2.08
+12.04.10.2007,Laowo Hilimbaruzo,Idanogawo,2317.0,ya,12.04.11.2015,Siofabanua,baru,3.29
+12.04.10.2008,Hililawa'e,Idanogawo,363.0,ya,12.04.10.2017,Ahedano,lama,2.26
+12.04.10.2009,Tuhewaebu,Idanogawo,475.0,ya,12.04.10.2017,Ahedano,lama,2.97
+12.04.10.2014,Sisobahili Iraonohura,Idanogawo,842.0,ya,12.04.10.2017,Ahedano,lama,4.87
+12.04.10.2015,Bozihona,Idanogawo,944.0,ya,12.04.10.2025,Biouti,baru,2.1
+12.04.10.2016,Oladano,Idanogawo,991.0,ya,12.04.10.2017,Ahedano,lama,1.48
+12.04.10.2017,Ahedano,Idanogawo,1038.0,ya,12.04.10.2017,Ahedano,lama,0.0
+12.04.10.2018,Hilina'a Tafuo,Idanogawo,1817.0,ya,12.04.11.2009,Sitolubanua,baru,3.24
+12.04.10.2019,Hilionozega,Idanogawo,473.0,ya,12.04.11.2009,Sitolubanua,baru,3.33
+12.04.10.2020,Mondrali,Idanogawo,498.0,ya,12.04.11.2009,Sitolubanua,baru,2.63
+12.04.10.2022,Tetehosi,Idanogawo,3251.0,ya,12.04.10.2022,Tetehosi,lama,0.0
+12.04.10.2023,Saiwahili Hiliadulo,Idanogawo,1045.0,ya,12.04.10.2022,Tetehosi,lama,2.12
+12.04.10.2024,Maliwa'a,Idanogawo,1382.0,ya,12.04.10.2025,Biouti,baru,2.06
+12.04.10.2025,Biouti,Idanogawo,1240.0,ya,12.04.10.2025,Biouti,baru,0.0
+12.04.10.2026,Awoni Lauso,Idanogawo,1092.0,ya,12.04.10.2025,Biouti,baru,3.97
+12.04.10.2027,Bobozioli Loloana'a,Idanogawo,1030.0,ya,12.04.10.2022,Tetehosi,lama,1.74
+12.04.10.2028,Sandruta,Idanogawo,776.0,ya,12.04.10.2025,Biouti,baru,2.66
+12.04.10.2029,Laira,Idanogawo,601.0,ya,12.04.10.2025,Biouti,baru,4.01
+12.04.10.2030,Otalua,Idanogawo,776.0,ya,12.04.10.2022,Tetehosi,lama,1.88
+12.04.10.2031,Baruzo,Idanogawo,872.0,ya,12.04.10.2022,Tetehosi,lama,1.85
+12.04.10.2032,Orahili Zuzundrao,Idanogawo,700.0,ya,12.04.10.2022,Tetehosi,lama,3.73
+12.04.10.2033,Tiga Serangkai Maliwa'a,Idanogawo,988.0,ya,12.04.10.2025,Biouti,baru,1.74
+12.04.10.2034,Hiligogowaya Maliwa'a,Idanogawo,729.0,ya,12.04.35.2003,La'uri,lama,2.99
+12.04.10.2035,Hili'adulo,Idanogawo,539.0,ya,12.04.35.2003,La'uri,lama,1.61
+12.04.10.2036,Hilimoasio Dua,Idanogawo,798.0,ya,12.04.10.2017,Ahedano,lama,1.83
+12.04.10.2037,Biouti Timur,Idanogawo,610.0,ya,12.04.10.2025,Biouti,baru,3.03
+12.04.11.2002,Sisarahili Bawolato,Bawolato,2437.0,ya,12.04.11.2002,Sisarahili Bawolato,lama,0.0
+12.04.11.2003,Hiliganoita,Bawolato,1184.0,ya,12.04.11.2002,Sisarahili Bawolato,lama,2.52
+12.04.11.2004,Gazamanu,Bawolato,1172.0,ya,12.04.11.2002,Sisarahili Bawolato,lama,3.2
+12.04.11.2005,Hilihoru,Bawolato,1649.0,ya,12.04.11.2002,Sisarahili Bawolato,lama,3.84
+12.04.11.2006,Hilialawa,Bawolato,671.0,ya,12.04.11.2010,Siofaewali,baru,3.66
+12.04.11.2007,Hilifaosi,Bawolato,1566.0,ya,12.04.11.2009,Sitolubanua,baru,2.45
+12.04.11.2008,Hiliwarokha,Bawolato,1165.0,ya,12.04.11.2010,Siofaewali,baru,2.39
+12.04.11.2009,Sitolubanua,Bawolato,1382.0,ya,12.04.11.2009,Sitolubanua,baru,0.0
+12.04.11.2010,Siofaewali,Bawolato,1444.0,ya,12.04.11.2010,Siofaewali,baru,0.0
+12.04.11.2011,Sohoya,Bawolato,566.0,ya,12.04.11.2010,Siofaewali,baru,1.4
+12.04.11.2012,Botohaenga,Bawolato,348.0,ya,12.04.11.2010,Siofaewali,baru,4.35
+12.04.11.2013,Orahili,Bawolato,511.0,ya,12.04.11.2009,Sitolubanua,baru,2.54
+12.04.11.2014,Tagaule,Bawolato,677.0,ya,12.04.11.2010,Siofaewali,baru,2.4
+12.04.11.2015,Siofabanua,Bawolato,2241.0,ya,12.04.11.2015,Siofabanua,baru,0.0
+12.04.11.2016,Sifaoro'asi Uluhou,Bawolato,1203.0,ya,12.04.11.2024,Hou,baru,2.76
+12.04.11.2017,Dahana,Bawolato,1242.0,ya,12.04.11.2002,Sisarahili Bawolato,lama,1.66
+12.04.11.2018,Orahua,Bawolato,1237.0,ya,12.04.11.2015,Siofabanua,baru,2.32
+12.04.11.2019,Banua Sibohou Silima Ewali,Bawolato,1072.0,ya,12.04.11.2002,Sisarahili Bawolato,lama,3.41
+12.04.11.2020,Si'ofaewali Selatan,Bawolato,739.0,ya,12.04.11.2010,Siofaewali,baru,1.08
+12.04.11.2021,Lagasimahe,Bawolato,501.0,ya,12.04.11.2009,Sitolubanua,baru,3.18
+12.04.11.2022,Hilihao Cugala,Bawolato,774.0,ya,12.04.11.2024,Hou,baru,2.05
+12.04.11.2023,Orahua Faondrato,Bawolato,430.0,ya,12.04.11.2010,Siofaewali,baru,2.56
+12.04.11.2024,Hou,Bawolato,866.0,ya,12.04.11.2024,Hou,baru,0.0
+12.04.11.2025,Sindrondro,Bawolato,570.0,ya,12.04.11.2009,Sitolubanua,baru,1.13
+12.04.11.2026,Balale Toba'a,Bawolato,477.0,ya,12.04.11.2002,Sisarahili Bawolato,lama,3.23
+12.04.20.2001,Fadoro Hunogoa,Hiliserangkai,1084.0,ya,12.04.20.2002,Lolofaoso Lalai,baru,4.32
+12.04.20.2002,Lolofaoso Lalai,Hiliserangkai,973.0,ya,12.04.20.2002,Lolofaoso Lalai,baru,0.0
+12.04.20.2003,Fulolo Lalai,Hiliserangkai,658.0,ya,12.04.20.2002,Lolofaoso Lalai,baru,2.21
+12.04.20.2004,Lawa-Lawa,Hiliserangkai,444.0,ya,12.04.21.2006,Hiliwa'ele II,lama,3.73
+12.04.20.2005,Lalai I/II,Hiliserangkai,1264.0,ya,12.04.20.2002,Lolofaoso Lalai,baru,4.2
+12.04.20.2006,Lolowua,Hiliserangkai,1047.0,ya,12.04.20.2007,Dahadano Botombawo,lama,2.79
+12.04.20.2007,Dahadano Botombawo,Hiliserangkai,911.0,ya,12.04.20.2007,Dahadano Botombawo,lama,0.0
+12.04.20.2008,Fadoro Lalai,Hiliserangkai,420.0,ya,12.04.20.2007,Dahadano Botombawo,lama,4.63
+12.04.20.2009,Lolowua Hiliwarasi,Hiliserangkai,435.0,ya,12.04.20.2007,Dahadano Botombawo,lama,1.56
+12.04.20.2010,Hilizia Lauru,Hiliserangkai,894.0,ya,12.04.20.2007,Dahadano Botombawo,lama,2.74
+12.04.20.2011,Ehosakhozi,Hiliserangkai,883.0,ya,12.04.06.2054,Hilizoi,baru,2.96
+12.04.20.2012,Awela,Hiliserangkai,768.0,ya,12.04.20.2002,Lolofaoso Lalai,baru,4.19
+12.04.20.2013,Onombongi,Hiliserangkai,576.0,ya,12.04.20.2002,Lolofaoso Lalai,baru,2.47
+12.04.20.2014,Orahili Idanoi,Hiliserangkai,1512.0,ya,12.04.06.2054,Hilizoi,baru,4.67
+12.04.20.2015,Lolofaoso,Hiliserangkai,685.0,ya,12.04.20.2002,Lolofaoso Lalai,baru,3.92
+12.04.21.2001,Hiligodu Botomuzoi,Botomuzoi,1041.0,ya,12.04.21.2012,Ononamolo Talafu,baru,2.7
+12.04.21.2002,Lasara Botomuzoi,Botomuzoi,837.0,ya,12.04.21.2012,Ononamolo Talafu,baru,2.17
+12.04.21.2003,Hiliwa'ele I,Botomuzoi,806.0,ya,12.04.21.2012,Ononamolo Talafu,baru,3.36
+12.04.21.2004,Hilimbowo Botomuzoi,Botomuzoi,338.0,ya,12.04.21.2006,Hiliwa'ele II,lama,2.15
+12.04.21.2005,Simanaere Botomuzoi,Botomuzoi,1198.0,ya,12.04.21.2006,Hiliwa'ele II,lama,2.81
+12.04.21.2006,Hiliwa'ele II,Botomuzoi,223.0,ya,12.04.21.2006,Hiliwa'ele II,lama,0.0
+12.04.21.2007,Tuhegafoa I,Botomuzoi,172.0,ya,12.04.20.2007,Dahadano Botombawo,lama,1.89
+12.04.21.2008,Balohili Botomuzoi,Botomuzoi,336.0,ya,12.04.20.2007,Dahadano Botombawo,lama,2.26
+12.04.21.2009,Hilihambawa Botomuzoi,Botomuzoi,499.0,ya,12.04.21.2006,Hiliwa'ele II,lama,1.29
+12.04.21.2010,Fulolo Botomuzoi,Botomuzoi,446.0,ya,12.04.21.2012,Ononamolo Talafu,baru,1.57
+12.04.21.2011,Loloana'a,Botomuzoi,339.0,ya,12.04.20.2007,Dahadano Botombawo,lama,3.24
+12.04.21.2012,Ononamolo Talafu,Botomuzoi,701.0,ya,12.04.21.2012,Ononamolo Talafu,baru,0.0
+12.04.21.2013,Sisobahili Dola,Botomuzoi,375.0,ya,12.04.20.2002,Lolofaoso Lalai,baru,2.96
+12.04.21.2014,Banua Sibohou Botomuzoi,Botomuzoi,356.0,ya,12.04.21.2012,Ononamolo Talafu,baru,3.71
+12.04.21.2015,Mohili Berua Botomuzoi,Botomuzoi,353.0,ya,12.04.21.2006,Hiliwa'ele II,lama,1.39
+12.04.21.2016,Tetehosi Botomuzoi,Botomuzoi,281.0,ya,12.04.20.2007,Dahadano Botombawo,lama,1.0
+12.04.21.2017,Talafu,Botomuzoi,835.0,ya,12.04.21.2012,Ononamolo Talafu,baru,0.93
+12.04.21.2018,Ola Nori,Botomuzoi,447.0,ya,12.04.21.2012,Ononamolo Talafu,baru,3.2
+12.04.27.2001,Orahili,Ulugawo,286.0,ya,12.04.27.2009,Holi,lama,3.82
+12.04.27.2002,Hiliweto Gela,Ulugawo,354.0,ya,12.04.27.2009,Holi,lama,2.05
+12.04.27.2003,Lawa-lawa Luo,Ulugawo,473.0,ya,12.04.27.2009,Holi,lama,3.47
+12.04.27.2004,Hilimbowo,Ulugawo,1356.0,ya,12.04.27.2006,Fatodano,baru,2.18
+12.04.27.2005,Hilibadalu,Ulugawo,491.0,ya,12.04.27.2006,Fatodano,baru,2.41
+12.04.27.2006,Fatodano,Ulugawo,1024.0,ya,12.04.27.2006,Fatodano,baru,0.0
+12.04.27.2007,Fahandrona,Ulugawo,914.0,ya,12.04.27.2006,Fatodano,baru,2.23
+12.04.27.2008,Onodalinga,Ulugawo,519.0,ya,12.04.27.2009,Holi,lama,3.31
+12.04.27.2009,Holi,Ulugawo,1295.0,ya,12.04.27.2009,Holi,lama,0.0
+12.04.27.2010,Sisobahili Ulugawo,Ulugawo,721.0,ya,12.04.27.2009,Holi,lama,1.47
+12.04.27.2011,Sifaoroasi Ulugawo,Ulugawo,1046.0,ya,12.04.27.2009,Holi,lama,1.58
+12.04.27.2012,Mohili,Ulugawo,670.0,ya,12.04.27.2006,Fatodano,baru,3.82
+12.04.27.2013,Hiligafoa,Ulugawo,600.0,ya,12.04.11.2015,Siofabanua,baru,4.41
+12.04.27.2014,Sisarahili Soroma'asi,Ulugawo,484.0,ya,12.04.27.2006,Fatodano,baru,2.27
+12.04.28.2001,Balodano,Ma'u,567.0,ya,12.04.28.2005,Lasara Siwalubanua,lama,2.96
+12.04.28.2002,Lewuoguru II,Ma'u,599.0,ya,12.04.28.2005,Lasara Siwalubanua,lama,4.88
+12.04.28.2003,Sihare'o III,Ma'u,982.0,ya,12.04.29.2006,Lewuoguru I,lama,2.19
+12.04.28.2004,Sisarahili Ma'u,Ma'u,1313.0,ya,12.04.28.2005,Lasara Siwalubanua,lama,2.64
+12.04.28.2005,Lasara Siwalubanua,Ma'u,2095.0,ya,12.04.28.2005,Lasara Siwalubanua,lama,0.0
+12.04.28.2006,Tuhemberua,Ma'u,844.0,ya,12.04.28.2005,Lasara Siwalubanua,lama,2.89
+12.04.28.2007,Atualuo,Ma'u,632.0,ya,12.04.28.2005,Lasara Siwalubanua,lama,1.65
+12.04.28.2008,Lewa-lewa,Ma'u,1158.0,ya,12.04.28.2005,Lasara Siwalubanua,lama,3.4
+12.04.28.2009,Dekha,Ma'u,1129.0,ya,12.04.06.2054,Hilizoi,baru,3.16
+12.04.28.2010,Sihare'o III Bawosalo'o Berua,Ma'u,449.0,ya,12.04.28.2005,Lasara Siwalubanua,lama,1.84
+12.04.28.2011,Sihare'o III Hilibadalu,Ma'u,482.0,ya,12.04.29.2006,Lewuoguru I,lama,1.72
+12.04.29.2001,Sisobawino I,Somolo-molo,304.0,ya,12.04.29.2006,Lewuoguru I,lama,4.32
+12.04.29.2002,I'odano,Somolo-molo,491.0,ya,12.04.29.2006,Lewuoguru I,lama,2.02
+12.04.29.2003,Huno,Somolo-molo,397.0,ya,12.04.29.2006,Lewuoguru I,lama,2.9
+12.04.29.2004,Sisaratandrawa,Somolo-molo,352.0,ya,12.04.29.2006,Lewuoguru I,lama,4.8
+12.04.29.2005,Somolo-molo,Somolo-molo,894.0,ya,12.04.06.2006,Hiliotalua,baru,1.85
+12.04.29.2006,Lewuoguru I,Somolo-molo,726.0,ya,12.04.29.2006,Lewuoguru I,lama,0.0
+12.04.29.2007,Sifaoroasi,Somolo-molo,361.0,ya,12.04.06.2006,Hiliotalua,baru,1.1
+12.04.29.2008,Lewuombanua,Somolo-molo,1294.0,ya,12.04.29.2006,Lewuoguru I,lama,3.96
+12.04.29.2009,Hiligodu Somolo-Molo,Somolo-molo,563.0,ya,12.04.06.2006,Hiliotalua,baru,2.67
+12.04.29.2010,Hilimborodano,Somolo-molo,492.0,ya,12.04.29.2006,Lewuoguru I,lama,2.32
+12.04.29.2011,So'ewali,Somolo-molo,611.0,ya,12.04.27.2009,Holi,lama,4.71
+12.04.35.2001,Tuhembuasi,Sogae'adu,1368.0,ya,12.04.35.2003,La'uri,lama,2.74
+12.04.35.2002,Hilibadalu,Sogae'adu,1253.0,ya,12.04.35.2003,La'uri,lama,1.43
+12.04.35.2003,La'uri,Sogae'adu,1339.0,ya,12.04.35.2003,La'uri,lama,0.0
+12.04.35.2004,Hilimbana,Sogae'adu,741.0,ya,12.04.06.2016,Hilisebua,baru,1.35
+12.04.35.2005,Saitagaramba,Sogae'adu,986.0,ya,12.04.06.2006,Hiliotalua,baru,3.14
+12.04.35.2006,Sogae'adu,Sogae'adu,755.0,ya,12.04.06.2016,Hilisebua,baru,1.45
+12.04.35.2007,Baruzo,Sogae'adu,808.0,ya,12.04.06.2019,Hiliweto Gido,lama,1.62
+12.04.35.2008,Tulumbaho,Sogae'adu,1395.0,ya,12.04.35.2003,La'uri,lama,2.9
+12.04.35.2009,Sisarahili Sogae'adu,Sogae'adu,1184.0,ya,12.04.35.2003,La'uri,lama,3.24
+12.04.35.2010,We'a-we'a,Sogae'adu,640.0,ya,12.04.06.2019,Hiliweto Gido,lama,2.36
+12.04.35.2011,Sihare'o Sogae'adu,Sogae'adu,1101.0,ya,12.04.06.2006,Hiliotalua,baru,1.25

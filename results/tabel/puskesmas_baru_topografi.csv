@@ -1,0 +1,73 @@
+S (km),Solusi,Puskesmas Baru,Kecamatan,Elevasi (mdpl),Lereng (°),Desa Dilayani,Penduduk Dilayani
+3,cakupan_maks,Akhelauwe,Gido,57.0,2.88,4,3301
+3,cakupan_maks,Hilisebua,Gido,15.0,2.02,5,6076
+3,cakupan_maks,Lolozasai,Gido,22.0,1.81,6,7195
+3,cakupan_maks,Hilizoi,Gido,108.0,8.46,4,3695
+3,cakupan_maks,Maliwa'a,Idanogawo,21.0,1.67,6,6346
+3,cakupan_maks,Baruzo,Idanogawo,30.0,0.91,4,6036
+3,cakupan_maks,Sitolubanua,Bawolato,24.0,0.64,6,5300
+3,cakupan_maks,Siofaewali,Bawolato,7.0,0.91,6,5021
+3,cakupan_maks,Siofabanua,Bawolato,177.0,9.06,2,3478
+3,cakupan_maks,Hou,Bawolato,45.0,0.57,3,2843
+3,cakupan_maks,Fulolo Botomuzoi,Botomuzoi,137.0,4.58,7,4623
+3,cakupan_maks,Dekha,Ma'u,152.0,10.51,2,2287
+3,kompromi,Hiliotalua,Gido,148.0,6.38,5,3971
+3,kompromi,Somi,Gido,15.0,3.04,2,3448
+3,kompromi,Umbu,Gido,18.0,2.36,4,4741
+3,kompromi,Hilina'a Tafuo,Idanogawo,24.0,0.0,4,3763
+3,kompromi,Biouti,Idanogawo,19.0,3.08,5,5330
+3,kompromi,Hilihoru,Bawolato,17.0,1.15,2,2320
+3,kompromi,Siofaewali,Bawolato,7.0,0.91,6,5021
+3,kompromi,Siofabanua,Bawolato,177.0,9.06,2,3478
+3,kompromi,Banua Sibohou Silima Ewali,Bawolato,21.0,1.62,2,2256
+3,kompromi,Tuhembuasi,Sogae'adu,41.0,4.45,3,3208
+3,kompromi,Hilimbana,Sogae'adu,25.0,1.43,4,3934
+3,kompromi,Tulumbaho,Sogae'adu,101.0,5.25,4,4205
+3,jarak_min,Fadoro Lauru,Hiliduho,121.0,5.89,5,3818
+3,jarak_min,Mazingo Tanose'o,Hiliduho,176.0,6.33,3,1929
+3,jarak_min,Hiliotalua,Gido,148.0,6.38,2,2153
+3,jarak_min,Olindrawa Sisarahili,Gido,58.0,8.65,4,3890
+3,jarak_min,Saiwahili Hiliadulo,Idanogawo,37.0,3.1,2,2413
+3,jarak_min,Hilihoru,Bawolato,17.0,1.15,2,2320
+3,jarak_min,Banua Sibohou Silima Ewali,Bawolato,21.0,1.62,2,2256
+3,jarak_min,Lolowua,Hiliserangkai,185.0,4.36,3,2361
+3,jarak_min,Simanaere Botomuzoi,Botomuzoi,147.0,8.46,2,1554
+3,jarak_min,Sihare'o III,Ma'u,350.0,10.66,3,1913
+3,jarak_min,Somolo-molo,Somolo-molo,104.0,5.06,4,2215
+3,jarak_min,Tulumbaho,Sogae'adu,101.0,5.25,3,3219
+5,cakupan_maks,Hiliotalua,Gido,148.0,6.38,7,5574
+5,cakupan_maks,Hilisebua,Gido,15.0,2.02,7,8104
+5,cakupan_maks,Soewe,Gido,9.0,0.0,6,7195
+5,cakupan_maks,Hilizoi,Gido,108.0,8.46,7,6933
+5,cakupan_maks,Biouti,Idanogawo,19.0,3.08,9,8386
+5,cakupan_maks,Sitolubanua,Bawolato,24.0,0.64,9,8091
+5,cakupan_maks,Siofaewali,Bawolato,7.0,0.91,8,6040
+5,cakupan_maks,Siofabanua,Bawolato,177.0,9.06,4,6395
+5,cakupan_maks,Hou,Bawolato,45.0,0.57,3,2843
+5,cakupan_maks,Lolofaoso Lalai,Hiliserangkai,264.0,11.62,8,6383
+5,cakupan_maks,Ononamolo Talafu,Botomuzoi,202.0,5.34,12,7560
+5,cakupan_maks,Fatodano,Ulugawo,225.0,11.75,6,4939
+5,kompromi,Hiliotalua,Gido,148.0,6.38,7,5574
+5,kompromi,Somi,Gido,15.0,3.04,3,4421
+5,kompromi,Soewe,Gido,9.0,0.0,5,6222
+5,kompromi,Tulumbaho Salo'o,Gido,18.0,3.46,5,3462
+5,kompromi,Maliwa'a,Idanogawo,21.0,1.67,7,6694
+5,kompromi,Hilihoru,Bawolato,17.0,1.15,2,2320
+5,kompromi,Sitolubanua,Bawolato,24.0,0.64,9,8091
+5,kompromi,Siofaewali,Bawolato,7.0,0.91,6,5021
+5,kompromi,Siofabanua,Bawolato,177.0,9.06,5,7169
+5,kompromi,Lasara Botomuzoi,Botomuzoi,202.0,2.83,10,6596
+5,kompromi,Lewuombanua,Somolo-molo,299.0,9.41,4,2808
+5,kompromi,Hilimbana,Sogae'adu,25.0,1.43,4,3934
+5,jarak_min,Hiliotalua,Gido,148.0,6.38,5,3971
+5,jarak_min,Hilisebua,Gido,15.0,2.02,5,4656
+5,jarak_min,Somi,Gido,15.0,3.04,3,4421
+5,jarak_min,Soewe,Gido,9.0,0.0,5,6222
+5,jarak_min,Olindrawa Sisarahili,Gido,58.0,8.65,5,4487
+5,jarak_min,Sisobahili Iraonohura,Idanogawo,158.0,9.16,4,2462
+5,jarak_min,Hiliganoita,Bawolato,20.0,0.64,3,3428
+5,jarak_min,Hilihoru,Bawolato,17.0,1.15,4,4224
+5,jarak_min,Fatodano,Ulugawo,225.0,11.75,6,4939
+5,jarak_min,Dekha,Ma'u,152.0,10.51,4,4065
+5,jarak_min,Lewuombanua,Somolo-molo,299.0,9.41,4,2808
+5,jarak_min,Tulumbaho,Sogae'adu,101.0,5.25,3,3219

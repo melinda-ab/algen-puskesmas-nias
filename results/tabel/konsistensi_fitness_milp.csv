@@ -1,0 +1,13 @@
+Model,S (km),Solusi,f1 GA (jiwa),f1 MILP (jiwa),Selisih f1 (jiwa),Selisih f1 (%),f2 GA (km),f2 MILP (km),Konsisten (f1 sama)
+Datar,3,A (Cakupan Maks),119963,119963,0,0.0,1.6341,1.6341,True
+Datar,3,K (Kompromi),102042,102042,0,0.0,1.2895,1.2895,True
+Datar,3,B (Jarak Minimal),75927,75927,0,0.0,1.0421,1.0421,True
+Datar,5,A (Cakupan Maks),148694,148694,0,0.0,2.0013,2.0013,True
+Datar,5,K (Kompromi),132731,132731,0,0.0,1.8188,1.8188,True
+Datar,5,B (Jarak Minimal),110912,110912,0,0.0,1.7204,1.7204,True
+Topografi,3,A (Cakupan Maks),111452,111452,0,0.0,1.6565,1.6565,True
+Topografi,3,K (Kompromi),96302,96302,0,0.0,1.3305,1.3305,True
+Topografi,3,B (Jarak Minimal),68895,68895,0,0.0,1.1029,1.1029,True
+Topografi,5,A (Cakupan Maks),148694,148694,0,0.0,2.1493,2.1493,True
+Topografi,5,K (Kompromi),134434,134434,0,0.0,1.9277,1.9277,True
+Topografi,5,B (Jarak Minimal),110717,110717,0,0.0,1.8138,1.8138,True

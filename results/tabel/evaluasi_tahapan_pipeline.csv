@@ -1,0 +1,229 @@
+Model,S (km),Tahapan,Metrik,Rata-rata,Std,Min,Maks,Rata-rata ± std
+Datar,3.0,1. Representasi & decoding,% kromosom awal valid (1 ≤ jml gen ≤ K_MAX),100.0,0.0,100.0,100.0,100.000 ± 0.000
+Datar,3.0,1. Representasi & decoding,% anak invalid sebelum repair,56.861,0.2783,56.345,57.59,56.861 ± 0.278
+Datar,3.0,1. Representasi & decoding,% solusi Front 1 akhir tidak valid,0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,3.0,1. Representasi & decoding,Pelanggaran aturan cakupan (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,3.0,1. Representasi & decoding,Pelanggaran assignment ke puskesmas terdekat (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,3.0,1. Representasi & decoding,Pelanggaran radius (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,3.0,1. Representasi & decoding,Galat maks hitung-ulang f1 (jiwa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,3.0,1. Representasi & decoding,Galat maks hitung-ulang f2 (km),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,3.0,2. Populasi awal,f1 minimum (% penduduk),40.0787,0.3857,39.7864,41.1099,40.079 ± 0.386
+Datar,3.0,2. Populasi awal,f1 maksimum (% penduduk),64.5925,1.653,61.2809,67.6846,64.593 ± 1.653
+Datar,3.0,2. Populasi awal,f2 minimum (km),1.3457,0.0249,1.2718,1.3861,1.346 ± 0.025
+Datar,3.0,2. Populasi awal,f2 maksimum (km),1.6227,0.0168,1.5935,1.6558,1.623 ± 0.017
+Datar,3.0,2. Populasi awal,"Diversity (rata-rata jarak Hamming, gen)",12.4137,0.5132,11.0691,13.6867,12.414 ± 0.513
+Datar,3.0,2. Populasi awal,% individu unik,99.7,0.596,98.0,100.0,99.700 ± 0.596
+Datar,3.0,2. Populasi awal,Ukuran Front 1 awal,6.9333,1.837,4.0,11.0,6.933 ± 1.837
+Datar,3.0,3. Evaluasi fitness,Waktu evaluasi per generasi (ms),8.4556,0.2976,7.8243,8.9689,8.456 ± 0.298
+Datar,3.0,3. Evaluasi fitness,Waktu evaluasi populasi awal (ms),10.12,2.3887,4.3009,17.0648,10.120 ± 2.389
+Datar,3.0,3. Evaluasi fitness,Evaluasi unik per run (kali),18458.4,183.4898,18073.0,18764.0,18458.400 ± 183.490
+Datar,3.0,3. Evaluasi fitness,% runtime untuk evaluasi fitness,25.4431,0.5365,24.5242,27.3255,25.443 ± 0.536
+Datar,3.0,4. Non-dominated sorting + crowding,Jumlah front (rata-rata per generasi),2.4517,0.0821,2.18,2.605,2.452 ± 0.082
+Datar,3.0,4. Non-dominated sorting + crowding,Jumlah front (generasi terakhir),1.6667,0.4795,1.0,2.0,1.667 ± 0.479
+Datar,3.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (rata-rata),61.9772,4.1991,51.03,70.295,61.977 ± 4.199
+Datar,3.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (maksimum),96.3333,5.2741,81.0,100.0,96.333 ± 5.274
+Datar,3.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (akhir),95.0,6.1644,81.0,100.0,95.000 ± 6.164
+Datar,3.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: rata-rata,0.0419,0.0031,0.0387,0.05,0.042 ± 0.003
+Datar,3.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: std,0.024,0.0052,0.0129,0.0362,0.024 ± 0.005
+Datar,3.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: maks,0.1633,0.0482,0.0862,0.3047,0.163 ± 0.048
+Datar,3.0,5. Selection (SUS + rank),Selection intensity (0.5 − persentil rata-rata induk),0.119,0.0002,0.1186,0.1193,0.119 ± 0.000
+Datar,3.0,5. Selection (SUS + rank),% induk unik per generasi,82.3363,0.0364,82.27,82.42,82.336 ± 0.036
+Datar,3.0,5. Selection (SUS + rank),"Diversity akhir (Hamming, gen)",8.0531,0.7396,6.6073,9.7737,8.053 ± 0.740
+Datar,3.0,5. Selection (SUS + rank),Diversity akhir / awal,0.6505,0.0745,0.5201,0.883,0.651 ± 0.074
+Datar,3.0,5. Selection (SUS + rank),Diversity minimum / awal,0.6326,0.0747,0.4953,0.8807,0.633 ± 0.075
+Datar,3.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari crossover (jumlah),15714.7,120.1029,15482.0,15972.0,15714.700 ± 120.103
+Datar,3.0,6. Variasi (anak baru yang masuk),% anak crossover masuk 100 terbaik,9.1729,0.4432,8.4238,10.0293,9.173 ± 0.443
+Datar,3.0,6. Variasi (anak baru yang masuk),% anak crossover masuk Front 1,3.2127,0.1832,2.8072,3.6009,3.213 ± 0.183
+Datar,3.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari swap (jumlah),5966.4,65.3044,5864.0,6087.0,5966.400 ± 65.304
+Datar,3.0,6. Variasi (anak baru yang masuk),% anak swap masuk 100 terbaik,5.912,0.3633,5.3052,6.8641,5.912 ± 0.363
+Datar,3.0,6. Variasi (anak baru yang masuk),% anak swap masuk Front 1,1.3544,0.1412,1.1178,1.5688,1.354 ± 0.141
+Datar,3.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari bitflip (jumlah),12575.3333,74.554,12401.0,12730.0,12575.333 ± 74.554
+Datar,3.0,6. Variasi (anak baru yang masuk),% anak bitflip masuk 100 terbaik,7.5687,0.4123,6.848,8.3122,7.569 ± 0.412
+Datar,3.0,6. Variasi (anak baru yang masuk),% anak bitflip masuk Front 1,1.941,0.1489,1.5748,2.2716,1.941 ± 0.149
+Datar,3.0,7. Repair,% anak diperbaiki per generasi (rata-rata),56.861,0.2783,56.345,57.59,56.861 ± 0.278
+Datar,3.0,7. Repair,Gen dibuang (total per run),23079.8667,315.6356,22447.0,23704.0,23079.867 ± 315.636
+Datar,3.0,7. Repair,Gen ditambah (total per run),0.2,0.4842,0.0,2.0,0.200 ± 0.484
+Datar,3.0,8. Evaluasi anak & merging,Anak baru unik per generasi,93.0818,0.4281,92.285,93.955,93.082 ± 0.428
+Datar,3.0,8. Evaluasi anak & merging,Anak masuk 100 terbaik per generasi,8.9802,0.4274,8.245,9.865,8.980 ± 0.427
+Datar,3.0,8. Evaluasi anak & merging,Anak masuk Front 1 per generasi,2.9632,0.1824,2.495,3.26,2.963 ± 0.182
+Datar,3.0,8. Evaluasi anak & merging,% anak baru masuk 100 terbaik,9.647,0.442,8.8361,10.5751,9.647 ± 0.442
+Datar,3.0,9. Elitisme,Pelanggaran monotonisitas HV (jumlah generasi),0.6333,1.0981,0.0,4.0,0.633 ± 1.098
+Datar,3.0,9. Elitisme,Pelanggaran monotonisitas f1/f2 terbaik (jumlah generasi),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,3.0,9. Elitisme,HV awal,0.3526,0.0094,0.3318,0.3739,0.353 ± 0.009
+Datar,3.0,9. Elitisme,HV akhir,0.4899,0.0044,0.4819,0.499,0.490 ± 0.004
+Datar,3.0,9. Elitisme,Kenaikan HV (%),39.0544,3.8257,32.1932,48.3624,39.054 ± 3.826
+Datar,3.0,10. Terminasi,Generasi konvergen (HV terakhir naik),199.3333,1.0283,196.0,200.0,199.333 ± 1.028
+Datar,3.0,10. Terminasi,Generasi berhenti,200.0,0.0,200.0,200.0,200.000 ± 0.000
+Datar,3.0,10. Terminasi,% run berhenti: stagnasi (30 gen tanpa perbaikan),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,3.0,10. Terminasi,% run berhenti: MAX_GEN (200),100.0,0.0,100.0,100.0,100.000 ± 0.000
+Datar,5.0,1. Representasi & decoding,% kromosom awal valid (1 ≤ jml gen ≤ K_MAX),100.0,0.0,100.0,100.0,100.000 ± 0.000
+Datar,5.0,1. Representasi & decoding,% anak invalid sebelum repair,56.7732,0.2603,56.31,57.27,56.773 ± 0.260
+Datar,5.0,1. Representasi & decoding,% solusi Front 1 akhir tidak valid,0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,5.0,1. Representasi & decoding,Pelanggaran aturan cakupan (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,5.0,1. Representasi & decoding,Pelanggaran assignment ke puskesmas terdekat (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,5.0,1. Representasi & decoding,Pelanggaran radius (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,5.0,1. Representasi & decoding,Galat maks hitung-ulang f1 (jiwa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,5.0,1. Representasi & decoding,Galat maks hitung-ulang f2 (km),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,5.0,2. Populasi awal,f1 minimum (% penduduk),71.2268,0.0,71.2268,71.2268,71.227 ± 0.000
+Datar,5.0,2. Populasi awal,f1 maksimum (% penduduk),94.0528,1.9799,90.4078,97.7861,94.053 ± 1.980
+Datar,5.0,2. Populasi awal,f2 minimum (km),2.066,0.0332,2.0199,2.1284,2.066 ± 0.033
+Datar,5.0,2. Populasi awal,f2 maksimum (km),2.5703,0.0262,2.5211,2.62,2.570 ± 0.026
+Datar,5.0,2. Populasi awal,"Diversity (rata-rata jarak Hamming, gen)",12.4137,0.5132,11.0691,13.6867,12.414 ± 0.513
+Datar,5.0,2. Populasi awal,% individu unik,99.7,0.596,98.0,100.0,99.700 ± 0.596
+Datar,5.0,2. Populasi awal,Ukuran Front 1 awal,6.2333,2.0288,2.0,10.0,6.233 ± 2.029
+Datar,5.0,3. Evaluasi fitness,Waktu evaluasi per generasi (ms),9.6495,1.3713,5.6811,10.8838,9.650 ± 1.371
+Datar,5.0,3. Evaluasi fitness,Waktu evaluasi populasi awal (ms),13.0168,3.1444,7.3005,22.3482,13.017 ± 3.144
+Datar,5.0,3. Evaluasi fitness,Evaluasi unik per run (kali),18582.4333,226.0408,17976.0,18954.0,18582.433 ± 226.041
+Datar,5.0,3. Evaluasi fitness,% runtime untuk evaluasi fitness,28.4778,1.3616,26.2617,32.4808,28.478 ± 1.362
+Datar,5.0,4. Non-dominated sorting + crowding,Jumlah front (rata-rata per generasi),3.7175,0.2557,3.325,4.245,3.718 ± 0.256
+Datar,5.0,4. Non-dominated sorting + crowding,Jumlah front (generasi terakhir),3.0,0.3714,2.0,4.0,3.000 ± 0.371
+Datar,5.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (rata-rata),28.6465,3.0937,23.295,35.435,28.647 ± 3.094
+Datar,5.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (maksimum),41.5333,5.1175,31.0,51.0,41.533 ± 5.117
+Datar,5.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (akhir),39.8333,5.2,30.0,51.0,39.833 ± 5.200
+Datar,5.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: rata-rata,0.1024,0.0138,0.0761,0.1354,0.102 ± 0.014
+Datar,5.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: std,0.0515,0.0128,0.0304,0.0752,0.051 ± 0.013
+Datar,5.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: maks,0.2604,0.0667,0.1692,0.3941,0.260 ± 0.067
+Datar,5.0,5. Selection (SUS + rank),Selection intensity (0.5 − persentil rata-rata induk),0.119,0.0002,0.1184,0.1194,0.119 ± 0.000
+Datar,5.0,5. Selection (SUS + rank),% induk unik per generasi,82.3347,0.0368,82.255,82.42,82.335 ± 0.037
+Datar,5.0,5. Selection (SUS + rank),"Diversity akhir (Hamming, gen)",8.3135,1.359,5.8267,12.1552,8.313 ± 1.359
+Datar,5.0,5. Selection (SUS + rank),Diversity akhir / awal,0.6715,0.1212,0.4758,0.9838,0.672 ± 0.121
+Datar,5.0,5. Selection (SUS + rank),Diversity minimum / awal,0.656,0.1189,0.4736,0.9745,0.656 ± 0.119
+Datar,5.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari crossover (jumlah),15776.2333,107.7483,15571.0,15975.0,15776.233 ± 107.748
+Datar,5.0,6. Variasi (anak baru yang masuk),% anak crossover masuk 100 terbaik,8.0623,0.4692,7.0485,9.2475,8.062 ± 0.469
+Datar,5.0,6. Variasi (anak baru yang masuk),% anak crossover masuk Front 1,1.9051,0.1965,1.4085,2.5433,1.905 ± 0.196
+Datar,5.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari swap (jumlah),5985.9,72.037,5869.0,6124.0,5985.900 ± 72.037
+Datar,5.0,6. Variasi (anak baru yang masuk),% anak swap masuk 100 terbaik,5.686,0.4379,4.856,6.4708,5.686 ± 0.438
+Datar,5.0,6. Variasi (anak baru yang masuk),% anak swap masuk Front 1,0.9541,0.153,0.7285,1.4087,0.954 ± 0.153
+Datar,5.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari bitflip (jumlah),12571.0,77.1988,12441.0,12720.0,12571.000 ± 77.199
+Datar,5.0,6. Variasi (anak baru yang masuk),% anak bitflip masuk 100 terbaik,7.1533,0.3624,6.3125,7.8677,7.153 ± 0.362
+Datar,5.0,6. Variasi (anak baru yang masuk),% anak bitflip masuk Front 1,1.3044,0.1569,1.0328,1.5725,1.304 ± 0.157
+Datar,5.0,7. Repair,% anak diperbaiki per generasi (rata-rata),56.7732,0.2603,56.31,57.27,56.773 ± 0.260
+Datar,5.0,7. Repair,Gen dibuang (total per run),23360.1,575.7319,21970.0,24911.0,23360.100 ± 575.732
+Datar,5.0,7. Repair,Gen ditambah (total per run),0.1333,0.3457,0.0,1.0,0.133 ± 0.346
+Datar,5.0,8. Evaluasi anak & merging,Anak baru unik per generasi,93.4163,0.5146,92.14,94.37,93.416 ± 0.515
+Datar,5.0,8. Evaluasi anak & merging,Anak masuk 100 terbaik per generasi,8.2093,0.36,7.59,9.105,8.209 ± 0.360
+Datar,5.0,8. Evaluasi anak & merging,Anak masuk Front 1 per generasi,1.8165,0.168,1.495,2.355,1.817 ± 0.168
+Datar,5.0,8. Evaluasi anak & merging,% anak baru masuk 100 terbaik,8.7881,0.3871,8.225,9.8252,8.788 ± 0.387
+Datar,5.0,9. Elitisme,Pelanggaran monotonisitas HV (jumlah generasi),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,5.0,9. Elitisme,Pelanggaran monotonisitas f1/f2 terbaik (jumlah generasi),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,5.0,9. Elitisme,HV awal,0.5489,0.0114,0.5259,0.5723,0.549 ± 0.011
+Datar,5.0,9. Elitisme,HV akhir,0.6444,0.0042,0.6362,0.65,0.644 ± 0.004
+Datar,5.0,9. Elitisme,Kenaikan HV (%),17.4337,2.1964,13.1131,21.8477,17.434 ± 2.196
+Datar,5.0,10. Terminasi,Generasi konvergen (HV terakhir naik),198.6,1.714,194.0,200.0,198.600 ± 1.714
+Datar,5.0,10. Terminasi,Generasi berhenti,200.0,0.0,200.0,200.0,200.000 ± 0.000
+Datar,5.0,10. Terminasi,% run berhenti: stagnasi (30 gen tanpa perbaikan),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Datar,5.0,10. Terminasi,% run berhenti: MAX_GEN (200),100.0,0.0,100.0,100.0,100.000 ± 0.000
+Topografi,3.0,1. Representasi & decoding,% kromosom awal valid (1 ≤ jml gen ≤ K_MAX),100.0,0.0,100.0,100.0,100.000 ± 0.000
+Topografi,3.0,1. Representasi & decoding,% anak invalid sebelum repair,56.1693,0.2497,55.79,56.63,56.169 ± 0.250
+Topografi,3.0,1. Representasi & decoding,% solusi Front 1 akhir tidak valid,0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,3.0,1. Representasi & decoding,Pelanggaran aturan cakupan (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,3.0,1. Representasi & decoding,Pelanggaran assignment ke puskesmas terdekat (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,3.0,1. Representasi & decoding,Pelanggaran radius (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,3.0,1. Representasi & decoding,Galat maks hitung-ulang f1 (jiwa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,3.0,1. Representasi & decoding,Galat maks hitung-ulang f2 (km),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,3.0,2. Populasi awal,f1 minimum (% penduduk),38.7253,0.2685,38.4367,39.3943,38.725 ± 0.269
+Topografi,3.0,2. Populasi awal,f1 maksimum (% penduduk),62.4021,2.0023,58.2787,66.4815,62.402 ± 2.002
+Topografi,3.0,2. Populasi awal,f2 minimum (km),1.3927,0.0245,1.3501,1.4458,1.393 ± 0.024
+Topografi,3.0,2. Populasi awal,f2 maksimum (km),1.6776,0.0193,1.6558,1.733,1.678 ± 0.019
+Topografi,3.0,2. Populasi awal,"Diversity (rata-rata jarak Hamming, gen)",12.3011,0.5031,10.9846,13.5295,12.301 ± 0.503
+Topografi,3.0,2. Populasi awal,% individu unik,99.7,0.596,98.0,100.0,99.700 ± 0.596
+Topografi,3.0,2. Populasi awal,Ukuran Front 1 awal,5.9,1.4937,3.0,9.0,5.900 ± 1.494
+Topografi,3.0,3. Evaluasi fitness,Waktu evaluasi per generasi (ms),6.243,1.6915,4.3825,8.1646,6.243 ± 1.692
+Topografi,3.0,3. Evaluasi fitness,Waktu evaluasi populasi awal (ms),6.9898,2.1488,3.9446,11.5636,6.990 ± 2.149
+Topografi,3.0,3. Evaluasi fitness,Evaluasi unik per run (kali),18457.1667,175.5757,18097.0,18759.0,18457.167 ± 175.576
+Topografi,3.0,3. Evaluasi fitness,% runtime untuk evaluasi fitness,26.5043,2.0283,23.9329,29.3088,26.504 ± 2.028
+Topografi,3.0,4. Non-dominated sorting + crowding,Jumlah front (rata-rata per generasi),2.5315,0.071,2.39,2.665,2.532 ± 0.071
+Topografi,3.0,4. Non-dominated sorting + crowding,Jumlah front (generasi terakhir),1.7667,0.4302,1.0,2.0,1.767 ± 0.430
+Topografi,3.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (rata-rata),59.2307,4.2817,48.4,67.75,59.231 ± 4.282
+Topografi,3.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (maksimum),95.1333,6.0271,79.0,100.0,95.133 ± 6.027
+Topografi,3.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (akhir),94.1667,6.3305,79.0,100.0,94.167 ± 6.330
+Topografi,3.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: rata-rata,0.0423,0.0032,0.039,0.0513,0.042 ± 0.003
+Topografi,3.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: std,0.0286,0.0053,0.0197,0.0401,0.029 ± 0.005
+Topografi,3.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: maks,0.1729,0.0446,0.1101,0.3105,0.173 ± 0.045
+Topografi,3.0,5. Selection (SUS + rank),Selection intensity (0.5 − persentil rata-rata induk),0.119,0.0002,0.1186,0.1196,0.119 ± 0.000
+Topografi,3.0,5. Selection (SUS + rank),% induk unik per generasi,82.3332,0.0345,82.26,82.41,82.333 ± 0.034
+Topografi,3.0,5. Selection (SUS + rank),"Diversity akhir (Hamming, gen)",8.1736,0.6637,6.9273,9.417,8.174 ± 0.664
+Topografi,3.0,5. Selection (SUS + rank),Diversity akhir / awal,0.6653,0.0576,0.5281,0.7893,0.665 ± 0.058
+Topografi,3.0,5. Selection (SUS + rank),Diversity minimum / awal,0.6473,0.0601,0.5264,0.7884,0.647 ± 0.060
+Topografi,3.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari crossover (jumlah),15719.6,96.737,15530.0,15869.0,15719.600 ± 96.737
+Topografi,3.0,6. Variasi (anak baru yang masuk),% anak crossover masuk 100 terbaik,8.6348,0.3261,8.1248,9.3239,8.635 ± 0.326
+Topografi,3.0,6. Variasi (anak baru yang masuk),% anak crossover masuk Front 1,2.8794,0.2106,2.2977,3.1435,2.879 ± 0.211
+Topografi,3.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari swap (jumlah),5996.0,67.9285,5904.0,6179.0,5996.000 ± 67.928
+Topografi,3.0,6. Variasi (anak baru yang masuk),% anak swap masuk 100 terbaik,5.6208,0.2922,5.1657,6.1799,5.621 ± 0.292
+Topografi,3.0,6. Variasi (anak baru yang masuk),% anak swap masuk Front 1,1.2471,0.1267,1.0296,1.5981,1.247 ± 0.127
+Topografi,3.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari bitflip (jumlah),12564.3667,75.8472,12408.0,12677.0,12564.367 ± 75.847
+Topografi,3.0,6. Variasi (anak baru yang masuk),% anak bitflip masuk 100 terbaik,7.2218,0.3415,6.5016,7.8323,7.222 ± 0.342
+Topografi,3.0,6. Variasi (anak baru yang masuk),% anak bitflip masuk Front 1,1.7756,0.1379,1.504,2.0925,1.776 ± 0.138
+Topografi,3.0,7. Repair,% anak diperbaiki per generasi (rata-rata),56.1693,0.2497,55.79,56.63,56.169 ± 0.250
+Topografi,3.0,7. Repair,Gen dibuang (total per run),22692.9,297.2909,22151.0,23320.0,22692.900 ± 297.291
+Topografi,3.0,7. Repair,Gen ditambah (total per run),0.2667,0.4498,0.0,1.0,0.267 ± 0.450
+Topografi,3.0,8. Evaluasi anak & merging,Anak baru unik per generasi,93.1528,0.3996,92.4,93.965,93.153 ± 0.400
+Topografi,3.0,8. Evaluasi anak & merging,Anak masuk 100 terbaik per generasi,8.4953,0.322,7.845,9.195,8.495 ± 0.322
+Topografi,3.0,8. Evaluasi anak & merging,Anak masuk Front 1 per generasi,2.67,0.1879,2.235,2.905,2.670 ± 0.188
+Topografi,3.0,8. Evaluasi anak & merging,% anak baru masuk 100 terbaik,9.1198,0.3448,8.4455,9.8463,9.120 ± 0.345
+Topografi,3.0,9. Elitisme,Pelanggaran monotonisitas HV (jumlah generasi),0.3333,0.8023,0.0,4.0,0.333 ± 0.802
+Topografi,3.0,9. Elitisme,Pelanggaran monotonisitas f1/f2 terbaik (jumlah generasi),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,3.0,9. Elitisme,HV awal,0.331,0.0097,0.3088,0.3555,0.331 ± 0.010
+Topografi,3.0,9. Elitisme,HV akhir,0.4411,0.0053,0.4312,0.455,0.441 ± 0.005
+Topografi,3.0,9. Elitisme,Kenaikan HV (%),33.401,4.2973,22.4326,43.5088,33.401 ± 4.297
+Topografi,3.0,10. Terminasi,Generasi konvergen (HV terakhir naik),199.1667,1.3153,196.0,200.0,199.167 ± 1.315
+Topografi,3.0,10. Terminasi,Generasi berhenti,200.0,0.0,200.0,200.0,200.000 ± 0.000
+Topografi,3.0,10. Terminasi,% run berhenti: stagnasi (30 gen tanpa perbaikan),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,3.0,10. Terminasi,% run berhenti: MAX_GEN (200),100.0,0.0,100.0,100.0,100.000 ± 0.000
+Topografi,5.0,1. Representasi & decoding,% kromosom awal valid (1 ≤ jml gen ≤ K_MAX),100.0,0.0,100.0,100.0,100.000 ± 0.000
+Topografi,5.0,1. Representasi & decoding,% anak invalid sebelum repair,56.1362,0.2953,55.585,56.555,56.136 ± 0.295
+Topografi,5.0,1. Representasi & decoding,% solusi Front 1 akhir tidak valid,0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,5.0,1. Representasi & decoding,Pelanggaran aturan cakupan (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,5.0,1. Representasi & decoding,Pelanggaran assignment ke puskesmas terdekat (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,5.0,1. Representasi & decoding,Pelanggaran radius (total desa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,5.0,1. Representasi & decoding,Galat maks hitung-ulang f1 (jiwa),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,5.0,1. Representasi & decoding,Galat maks hitung-ulang f2 (km),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,5.0,2. Populasi awal,f1 minimum (% penduduk),68.1693,0.0468,68.1608,68.417,68.169 ± 0.047
+Topografi,5.0,2. Populasi awal,f1 maksimum (% penduduk),92.2722,1.5682,90.0763,96.2541,92.272 ± 1.568
+Topografi,5.0,2. Populasi awal,f2 minimum (km),2.1574,0.0393,2.0722,2.2379,2.157 ± 0.039
+Topografi,5.0,2. Populasi awal,f2 maksimum (km),2.6665,0.0272,2.6112,2.7206,2.667 ± 0.027
+Topografi,5.0,2. Populasi awal,"Diversity (rata-rata jarak Hamming, gen)",12.3011,0.5031,10.9846,13.5295,12.301 ± 0.503
+Topografi,5.0,2. Populasi awal,% individu unik,99.7,0.596,98.0,100.0,99.700 ± 0.596
+Topografi,5.0,2. Populasi awal,Ukuran Front 1 awal,5.7667,1.8323,3.0,10.0,5.767 ± 1.832
+Topografi,5.0,3. Evaluasi fitness,Waktu evaluasi per generasi (ms),8.2112,1.9331,5.239,10.2287,8.211 ± 1.933
+Topografi,5.0,3. Evaluasi fitness,Waktu evaluasi populasi awal (ms),10.5658,4.1084,4.5086,22.8146,10.566 ± 4.108
+Topografi,5.0,3. Evaluasi fitness,Evaluasi unik per run (kali),18418.1333,308.1313,17528.0,18830.0,18418.133 ± 308.131
+Topografi,5.0,3. Evaluasi fitness,% runtime untuk evaluasi fitness,28.8113,1.8308,26.5397,32.2936,28.811 ± 1.831
+Topografi,5.0,4. Non-dominated sorting + crowding,Jumlah front (rata-rata per generasi),3.674,0.1344,3.41,4.04,3.674 ± 0.134
+Topografi,5.0,4. Non-dominated sorting + crowding,Jumlah front (generasi terakhir),2.9667,0.1826,2.0,3.0,2.967 ± 0.183
+Topografi,5.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (rata-rata),30.1375,1.9693,25.635,34.955,30.137 ± 1.969
+Topografi,5.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (maksimum),44.3333,3.4173,38.0,50.0,44.333 ± 3.417
+Topografi,5.0,4. Non-dominated sorting + crowding,Ukuran Front 1 (akhir),43.1333,3.9369,33.0,49.0,43.133 ± 3.937
+Topografi,5.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: rata-rata,0.0917,0.009,0.0791,0.1185,0.092 ± 0.009
+Topografi,5.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: std,0.0485,0.0114,0.03,0.0722,0.048 ± 0.011
+Topografi,5.0,4. Non-dominated sorting + crowding,Crowding distance Front 1 akhir: maks,0.2643,0.0686,0.1547,0.3874,0.264 ± 0.069
+Topografi,5.0,5. Selection (SUS + rank),Selection intensity (0.5 − persentil rata-rata induk),0.119,0.0002,0.1185,0.1194,0.119 ± 0.000
+Topografi,5.0,5. Selection (SUS + rank),% induk unik per generasi,82.323,0.0328,82.27,82.405,82.323 ± 0.033
+Topografi,5.0,5. Selection (SUS + rank),"Diversity akhir (Hamming, gen)",7.7785,1.1099,6.0687,10.0259,7.778 ± 1.110
+Topografi,5.0,5. Selection (SUS + rank),Diversity akhir / awal,0.6335,0.0944,0.4826,0.8362,0.633 ± 0.094
+Topografi,5.0,5. Selection (SUS + rank),Diversity minimum / awal,0.6197,0.0935,0.4521,0.8362,0.620 ± 0.094
+Topografi,5.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari crossover (jumlah),15738.4667,147.6797,15365.0,16071.0,15738.467 ± 147.680
+Topografi,5.0,6. Variasi (anak baru yang masuk),% anak crossover masuk 100 terbaik,7.9729,0.321,7.3783,8.7263,7.973 ± 0.321
+Topografi,5.0,6. Variasi (anak baru yang masuk),% anak crossover masuk Front 1,1.8549,0.1143,1.6228,2.0403,1.855 ± 0.114
+Topografi,5.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari swap (jumlah),6003.6333,67.7991,5887.0,6180.0,6003.633 ± 67.799
+Topografi,5.0,6. Variasi (anak baru yang masuk),% anak swap masuk 100 terbaik,5.5689,0.3834,4.6771,6.4327,5.569 ± 0.383
+Topografi,5.0,6. Variasi (anak baru yang masuk),% anak swap masuk Front 1,0.9011,0.1499,0.5677,1.2768,0.901 ± 0.150
+Topografi,5.0,6. Variasi (anak baru yang masuk),Anak baru berasal dari bitflip (jumlah),12575.6333,82.669,12398.0,12750.0,12575.633 ± 82.669
+Topografi,5.0,6. Variasi (anak baru yang masuk),% anak bitflip masuk 100 terbaik,6.9762,0.3726,6.3406,7.7975,6.976 ± 0.373
+Topografi,5.0,6. Variasi (anak baru yang masuk),% anak bitflip masuk Front 1,1.266,0.1162,1.0327,1.4853,1.266 ± 0.116
+Topografi,5.0,7. Repair,% anak diperbaiki per generasi (rata-rata),56.1362,0.2953,55.585,56.555,56.136 ± 0.295
+Topografi,5.0,7. Repair,Gen dibuang (total per run),22559.9667,491.2197,21526.0,23482.0,22559.967 ± 491.220
+Topografi,5.0,7. Repair,Gen ditambah (total per run),0.2,0.4842,0.0,2.0,0.200 ± 0.484
+Topografi,5.0,8. Evaluasi anak & merging,Anak baru unik per generasi,93.1522,0.6415,91.24,93.97,93.152 ± 0.641
+Topografi,5.0,8. Evaluasi anak & merging,Anak masuk 100 terbaik per generasi,8.0328,0.3179,7.48,8.955,8.033 ± 0.318
+Topografi,5.0,8. Evaluasi anak & merging,Anak masuk Front 1 per generasi,1.7528,0.1157,1.525,1.945,1.753 ± 0.116
+Topografi,5.0,8. Evaluasi anak & merging,% anak baru masuk 100 terbaik,8.623,0.3258,8.0795,9.5694,8.623 ± 0.326
+Topografi,5.0,9. Elitisme,Pelanggaran monotonisitas HV (jumlah generasi),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,5.0,9. Elitisme,Pelanggaran monotonisitas f1/f2 terbaik (jumlah generasi),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,5.0,9. Elitisme,HV awal,0.5219,0.0104,0.5023,0.5454,0.522 ± 0.010
+Topografi,5.0,9. Elitisme,HV akhir,0.6243,0.0039,0.6188,0.6308,0.624 ± 0.004
+Topografi,5.0,9. Elitisme,Kenaikan HV (%),19.6714,2.4248,14.501,23.3823,19.671 ± 2.425
+Topografi,5.0,10. Terminasi,Generasi konvergen (HV terakhir naik),198.0333,3.068,184.0,200.0,198.033 ± 3.068
+Topografi,5.0,10. Terminasi,Generasi berhenti,200.0,0.0,200.0,200.0,200.000 ± 0.000
+Topografi,5.0,10. Terminasi,% run berhenti: stagnasi (30 gen tanpa perbaikan),0.0,0.0,0.0,0.0,0.000 ± 0.000
+Topografi,5.0,10. Terminasi,% run berhenti: MAX_GEN (200),100.0,0.0,100.0,100.0,100.000 ± 0.000

@@ -1,0 +1,171 @@
+id,nama,kecamatan,lat_f,lon_f,populasi_f,ada_fasilitas_i,elevasi_mdpl,slope_deg,slope_pct,kelas_medan,layak_kandidat
+12.04.05.2001,Ononamolo I Bot,Hiliduho,1.231759,97.511608,638.0,0,135.0,10.66,18.8,Bergelombang (5°-12°),True
+12.04.05.2021,Dima,Hiliduho,1.258527,97.558864,636.0,0,166.0,6.66,11.7,Bergelombang (5°-12°),True
+12.04.05.2022,Sinarikhi,Hiliduho,1.238843,97.544729,893.0,0,156.0,13.0,23.1,Curam/Berbukit (>12°),False
+12.04.05.2023,Ombolata Salo'o,Hiliduho,1.226261,97.537103,436.0,0,90.0,1.46,2.5,Datar/Landai (<5°),True
+12.04.05.2024,Sisobalauru,Hiliduho,1.209999,97.490633,583.0,0,137.0,10.27,18.1,Bergelombang (5°-12°),True
+12.04.05.2025,Tuhegafoa II,Hiliduho,1.20539,97.502337,642.0,0,179.0,13.63,24.3,Curam/Berbukit (>12°),False
+12.04.05.2027,Fadoro Lauru,Hiliduho,1.243139,97.528504,1190.0,0,121.0,5.89,10.3,Bergelombang (5°-12°),True
+12.04.05.2028,Lasara Tanose'o,Hiliduho,1.250408,97.508498,661.0,0,125.0,4.25,7.4,Datar/Landai (<5°),True
+12.04.05.2030,Hiliduho,Hiliduho,1.258508,97.531978,395.0,1,196.0,10.14,17.9,Bergelombang (5°-12°),False
+12.04.05.2031,Hiligodu Tanose'o,Hiliduho,1.256327,97.542736,645.0,0,300.0,6.73,11.8,Bergelombang (5°-12°),True
+12.04.05.2032,Sisobahili I Tanose'o,Hiliduho,1.275431,97.534235,820.0,0,142.0,9.24,16.3,Bergelombang (5°-12°),True
+12.04.05.2033,Onozitolidulu,Hiliduho,1.23453,97.555784,188.0,0,264.0,4.52,7.9,Datar/Landai (<5°),True
+12.04.05.2034,Mazingo Tanose'o,Hiliduho,1.267944,97.555645,929.0,0,176.0,6.33,11.1,Bergelombang (5°-12°),True
+12.04.05.2040,Onowaembo Hiligara,Hiliduho,1.251688,97.556066,364.0,0,251.0,5.31,9.3,Bergelombang (5°-12°),True
+12.04.05.2041,Silimabanua,Hiliduho,1.215747,97.520403,485.0,0,123.0,16.22,29.1,Curam/Berbukit (>12°),False
+12.04.05.2042,Ombolata Sisarahili,Hiliduho,1.227487,97.498147,381.0,0,119.0,2.06,3.6,Datar/Landai (<5°),True
+12.04.06.2006,Hiliotalua,Gido,1.063683,97.697371,1052.0,0,148.0,6.38,11.2,Bergelombang (5°-12°),True
+12.04.06.2008,Akhelauwe,Gido,1.08927,97.692869,617.0,0,57.0,2.88,5.0,Datar/Landai (<5°),True
+12.04.06.2016,Hilisebua,Gido,1.114675,97.753996,1506.0,0,15.0,2.02,3.5,Datar/Landai (<5°),True
+12.04.06.2017,Somi,Gido,1.135884,97.747958,2142.0,0,15.0,3.04,5.3,Datar/Landai (<5°),True
+12.04.06.2018,Sirete,Gido,1.14522,97.733549,973.0,0,12.0,2.64,4.6,Datar/Landai (<5°),True
+12.04.06.2019,Hiliweto Gido,Gido,1.11419,97.724223,2333.0,1,25.0,2.45,4.3,Datar/Landai (<5°),False
+12.04.06.2020,Loloana'a Gido,Gido,1.104438,97.678812,400.0,0,145.0,8.81,15.5,Bergelombang (5°-12°),True
+12.04.06.2022,Sisobahili,Gido,1.129052,97.661575,1034.0,0,84.0,14.37,25.6,Curam/Berbukit (>12°),False
+12.04.06.2023,Lahemo,Gido,1.112215,97.707196,1117.0,0,68.0,6.32,11.1,Bergelombang (5°-12°),True
+12.04.06.2024,Ladea,Gido,1.124953,97.699147,569.0,0,48.0,7.52,13.2,Bergelombang (5°-12°),True
+12.04.06.2027,Umbu,Gido,1.147378,97.723789,893.0,0,18.0,2.36,4.1,Datar/Landai (<5°),True
+12.04.06.2028,Soewe,Gido,1.144505,97.715088,1615.0,0,9.0,0.0,0.0,Datar/Landai (<5°),True
+12.04.06.2029,Lolozasai,Gido,1.149024,97.708573,1260.0,0,22.0,1.81,3.2,Datar/Landai (<5°),True
+12.04.06.2030,Lasara Idanoi,Gido,1.136411,97.690607,1885.0,0,84.0,21.9,40.2,Curam/Berbukit (>12°),False
+12.04.06.2050,Lasela,Gido,1.133198,97.790185,722.0,0,10.0,2.64,4.6,Datar/Landai (<5°),True
+12.04.06.2051,Ladea Orahua,Gido,1.097468,97.773048,932.0,0,18.0,0.0,0.0,Datar/Landai (<5°),True
+12.04.06.2052,Tulumbaho Salo'o,Gido,1.120501,97.803297,753.0,0,18.0,3.46,6.0,Datar/Landai (<5°),True
+12.04.06.2053,Nifalo'olauru,Gido,1.107741,97.693184,597.0,0,220.0,6.33,11.1,Bergelombang (5°-12°),True
+12.04.06.2054,Hilizoi,Gido,1.110951,97.663401,1378.0,0,108.0,8.46,14.9,Bergelombang (5°-12°),True
+12.04.06.2055,Somi Botogo'o,Gido,1.144406,97.772243,1306.0,0,3.0,0.41,0.7,Datar/Landai (<5°),True
+12.04.06.2056,Olindrawa Sisarahili,Gido,1.098412,97.712811,1170.0,0,58.0,8.65,15.2,Bergelombang (5°-12°),True
+12.04.10.2005,Hilimoasio,Idanogawo,1.044068,97.739128,795.0,0,189.0,22.74,41.9,Curam/Berbukit (>12°),False
+12.04.10.2006,Tetegeona'ai,Idanogawo,0.998635,97.807222,773.0,0,41.0,3.35,5.9,Datar/Landai (<5°),True
+12.04.10.2007,Laowo Hilimbaruzo,Idanogawo,0.993031,97.781386,2317.0,0,244.0,12.83,22.8,Curam/Berbukit (>12°),False
+12.04.10.2008,Hililawa'e,Idanogawo,1.00278,97.763924,363.0,0,175.0,12.12,21.5,Curam/Berbukit (>12°),False
+12.04.10.2009,Tuhewaebu,Idanogawo,1.000517,97.748162,475.0,0,217.0,13.59,24.2,Curam/Berbukit (>12°),False
+12.04.10.2014,Sisobahili Iraonohura,Idanogawo,1.030096,97.726952,842.0,0,158.0,9.16,16.1,Bergelombang (5°-12°),True
+12.04.10.2015,Bozihona,Idanogawo,1.084267,97.828687,944.0,0,8.0,1.67,2.9,Datar/Landai (<5°),True
+12.04.10.2016,Oladano,Idanogawo,1.012547,97.764333,991.0,0,50.0,8.27,14.5,Bergelombang (5°-12°),True
+12.04.10.2017,Ahedano,Idanogawo,1.02067,97.758751,1038.0,1,36.0,1.54,2.7,Datar/Landai (<5°),False
+12.04.10.2018,Hilina'a Tafuo,Idanogawo,1.019066,97.804413,1817.0,0,24.0,0.0,0.0,Datar/Landai (<5°),True
+12.04.10.2019,Hilionozega,Idanogawo,1.029295,97.826462,473.0,0,31.0,2.88,5.0,Datar/Landai (<5°),True
+12.04.10.2020,Mondrali,Idanogawo,1.021225,97.834705,498.0,0,17.0,1.28,2.2,Datar/Landai (<5°),True
+12.04.10.2022,Tetehosi,Idanogawo,1.025255,97.773784,3251.0,1,35.0,1.28,2.2,Datar/Landai (<5°),False
+12.04.10.2023,Saiwahili Hiliadulo,Idanogawo,1.044019,97.770888,1045.0,0,37.0,3.1,5.4,Datar/Landai (<5°),True
+12.04.10.2024,Maliwa'a,Idanogawo,1.060549,97.818723,1382.0,0,21.0,1.67,2.9,Datar/Landai (<5°),True
+12.04.10.2025,Biouti,Idanogawo,1.077442,97.811081,1240.0,0,19.0,3.08,5.4,Datar/Landai (<5°),True
+12.04.10.2026,Awoni Lauso,Idanogawo,1.04397,97.823379,1092.0,0,16.0,0.41,0.7,Datar/Landai (<5°),True
+12.04.10.2027,Bobozioli Loloana'a,Idanogawo,1.025932,97.788845,1030.0,0,26.0,0.41,0.7,Datar/Landai (<5°),True
+12.04.10.2028,Sandruta,Idanogawo,1.097682,97.79834,776.0,0,19.0,2.64,4.6,Datar/Landai (<5°),True
+12.04.10.2029,Laira,Idanogawo,1.11338,97.813805,601.0,0,9.0,2.46,4.3,Datar/Landai (<5°),True
+12.04.10.2030,Otalua,Idanogawo,1.036382,97.786071,776.0,0,57.0,6.02,10.5,Bergelombang (5°-12°),True
+12.04.10.2031,Baruzo,Idanogawo,1.012597,97.782417,872.0,0,30.0,0.91,1.6,Datar/Landai (<5°),True
+12.04.10.2032,Orahili Zuzundrao,Idanogawo,1.041657,97.80298,700.0,0,43.0,6.26,11.0,Bergelombang (5°-12°),True
+12.04.10.2033,Tiga Serangkai Maliwa'a,Idanogawo,1.071024,97.796782,988.0,0,21.0,0.91,1.6,Datar/Landai (<5°),True
+12.04.10.2034,Hiligogowaya Maliwa'a,Idanogawo,1.079195,97.783297,729.0,0,29.0,1.43,2.5,Datar/Landai (<5°),True
+12.04.10.2035,Hili'adulo,Idanogawo,1.069271,97.769885,539.0,0,30.0,2.56,4.5,Datar/Landai (<5°),True
+12.04.10.2036,Hilimoasio Dua,Idanogawo,1.032499,97.751194,798.0,0,157.0,6.87,12.0,Bergelombang (5°-12°),True
+12.04.10.2037,Biouti Timur,Idanogawo,1.101634,97.823692,610.0,0,14.0,1.15,2.0,Datar/Landai (<5°),True
+12.04.11.2002,Sisarahili Bawolato,Bawolato,0.952684,97.901919,2437.0,1,21.0,0.64,1.1,Datar/Landai (<5°),False
+12.04.11.2003,Hiliganoita,Bawolato,0.946628,97.880061,1184.0,0,20.0,0.64,1.1,Datar/Landai (<5°),True
+12.04.11.2004,Gazamanu,Bawolato,0.925684,97.892002,1172.0,0,13.0,0.64,1.1,Datar/Landai (<5°),True
+12.04.11.2005,Hilihoru,Bawolato,0.98724,97.901755,1649.0,0,17.0,1.15,2.0,Datar/Landai (<5°),True
+12.04.11.2006,Hilialawa,Bawolato,0.996349,97.891962,671.0,0,10.0,0.29,0.5,Datar/Landai (<5°),True
+12.04.11.2007,Hilifaosi,Bawolato,0.978258,97.832425,1566.0,0,24.0,2.31,4.0,Datar/Landai (<5°),True
+12.04.11.2008,Hiliwarokha,Bawolato,1.006131,97.876621,1165.0,0,14.0,1.18,2.1,Datar/Landai (<5°),True
+12.04.11.2009,Sitolubanua,Bawolato,0.999331,97.825855,1382.0,0,24.0,0.64,1.1,Datar/Landai (<5°),True
+12.04.11.2010,Siofaewali,Bawolato,1.027239,97.880527,1444.0,0,7.0,0.91,1.6,Datar/Landai (<5°),True
+12.04.11.2011,Sohoya,Bawolato,1.033208,97.869449,566.0,0,19.0,0.41,0.7,Datar/Landai (<5°),True
+12.04.11.2012,Botohaenga,Bawolato,1.053727,97.851773,348.0,0,19.0,0.91,1.6,Datar/Landai (<5°),True
+12.04.11.2013,Orahili,Bawolato,1.015057,97.842419,511.0,0,13.0,0.0,0.0,Datar/Landai (<5°),True
+12.04.11.2014,Tagaule,Bawolato,1.044782,97.893146,677.0,0,5.0,1.28,2.2,Datar/Landai (<5°),True
+12.04.11.2015,Siofabanua,Bawolato,0.970232,97.78659,2241.0,0,177.0,9.06,15.9,Bergelombang (5°-12°),True
+12.04.11.2016,Sifaoro'asi Uluhou,Bawolato,0.936045,97.812991,1203.0,0,142.0,22.33,41.1,Curam/Berbukit (>12°),False
+12.04.11.2017,Dahana,Bawolato,0.967194,97.90533,1242.0,0,22.0,0.86,1.5,Datar/Landai (<5°),True
+12.04.11.2018,Orahua,Bawolato,0.953649,97.793622,1237.0,0,131.0,16.56,29.7,Curam/Berbukit (>12°),False
+12.04.11.2019,Banua Sibohou Silima Ewali,Bawolato,0.952279,97.871248,1072.0,0,21.0,1.62,2.8,Datar/Landai (<5°),True
+12.04.11.2020,Si'ofaewali Selatan,Bawolato,1.023297,97.889382,739.0,0,11.0,0.64,1.1,Datar/Landai (<5°),True
+12.04.11.2021,Lagasimahe,Bawolato,1.012261,97.851376,501.0,0,12.0,0.57,1.0,Datar/Landai (<5°),True
+12.04.11.2022,Hilihao Cugala,Bawolato,0.961576,97.819506,774.0,0,126.0,5.39,9.4,Bergelombang (5°-12°),True
+12.04.11.2023,Orahua Faondrato,Bawolato,1.04048,97.861692,430.0,0,14.0,2.45,4.3,Datar/Landai (<5°),True
+12.04.11.2024,Hou,Bawolato,0.949694,97.832204,866.0,0,45.0,0.57,1.0,Datar/Landai (<5°),True
+12.04.11.2025,Sindrondro,Bawolato,1.000026,97.835843,570.0,0,24.0,1.15,2.0,Datar/Landai (<5°),True
+12.04.11.2026,Balale Toba'a,Bawolato,0.941127,97.928561,477.0,0,11.0,2.24,3.9,Datar/Landai (<5°),True
+12.04.20.2001,Fadoro Hunogoa,Hiliserangkai,1.114248,97.57967,1084.0,0,148.0,4.37,7.6,Datar/Landai (<5°),True
+12.04.20.2002,Lolofaoso Lalai,Hiliserangkai,1.141926,97.601174,973.0,0,264.0,11.62,20.6,Bergelombang (5°-12°),True
+12.04.20.2003,Fulolo Lalai,Hiliserangkai,1.153039,97.586247,658.0,0,216.0,12.83,22.8,Curam/Berbukit (>12°),False
+12.04.20.2004,Lawa-Lawa,Hiliserangkai,1.175084,97.592084,444.0,0,254.0,14.91,26.6,Curam/Berbukit (>12°),False
+12.04.20.2005,Lalai I/II,Hiliserangkai,1.1722,97.613083,1264.0,0,132.0,10.16,17.9,Bergelombang (5°-12°),True
+12.04.20.2006,Lolowua,Hiliserangkai,1.203,97.586885,1047.0,0,185.0,4.36,7.6,Datar/Landai (<5°),True
+12.04.20.2007,Dahadano Botombawo,Hiliserangkai,1.205985,97.563185,911.0,1,222.0,4.29,7.5,Datar/Landai (<5°),False
+12.04.20.2008,Fadoro Lalai,Hiliserangkai,1.196437,97.602513,420.0,0,192.0,12.74,22.6,Curam/Berbukit (>12°),False
+12.04.20.2009,Lolowua Hiliwarasi,Hiliserangkai,1.1929,97.567381,435.0,0,254.0,6.94,12.2,Bergelombang (5°-12°),True
+12.04.20.2010,Hilizia Lauru,Hiliserangkai,1.18966,97.57935,894.0,0,335.0,7.33,12.9,Bergelombang (5°-12°),True
+12.04.20.2011,Ehosakhozi,Hiliserangkai,1.126065,97.642866,883.0,0,219.0,12.6,22.4,Curam/Berbukit (>12°),False
+12.04.20.2012,Awela,Hiliserangkai,1.143107,97.633438,768.0,0,143.0,10.83,19.1,Bergelombang (5°-12°),True
+12.04.20.2013,Onombongi,Hiliserangkai,1.132723,97.619255,576.0,0,123.0,7.54,13.2,Bergelombang (5°-12°),True
+12.04.20.2014,Orahili Idanoi,Hiliserangkai,1.111496,97.627157,1512.0,0,292.0,15.06,26.9,Curam/Berbukit (>12°),False
+12.04.20.2015,Lolofaoso,Hiliserangkai,1.112338,97.593302,685.0,0,225.0,17.18,30.9,Curam/Berbukit (>12°),False
+12.04.21.2001,Hiligodu Botomuzoi,Botomuzoi,1.164631,97.507749,1041.0,0,72.0,7.67,13.5,Bergelombang (5°-12°),True
+12.04.21.2002,Lasara Botomuzoi,Botomuzoi,1.173853,97.518663,837.0,0,202.0,2.83,4.9,Datar/Landai (<5°),True
+12.04.21.2003,Hiliwa'ele I,Botomuzoi,1.183839,97.534004,806.0,0,137.0,8.37,14.7,Bergelombang (5°-12°),True
+12.04.21.2004,Hilimbowo Botomuzoi,Botomuzoi,1.180167,97.552952,338.0,0,92.0,2.59,4.5,Datar/Landai (<5°),True
+12.04.21.2005,Simanaere Botomuzoi,Botomuzoi,1.149819,97.54947,1198.0,0,147.0,8.46,14.9,Bergelombang (5°-12°),True
+12.04.21.2006,Hiliwa'ele II,Botomuzoi,1.168155,97.565229,223.0,1,188.0,10.57,18.7,Bergelombang (5°-12°),False
+12.04.21.2007,Tuhegafoa I,Botomuzoi,1.193521,97.552302,172.0,0,171.0,3.97,6.9,Datar/Landai (<5°),True
+12.04.21.2008,Balohili Botomuzoi,Botomuzoi,1.201966,97.543924,336.0,0,177.0,3.45,6.0,Datar/Landai (<5°),True
+12.04.21.2009,Hilihambawa Botomuzoi,Botomuzoi,1.178018,97.56525,499.0,0,144.0,7.97,14.0,Bergelombang (5°-12°),True
+12.04.21.2010,Fulolo Botomuzoi,Botomuzoi,1.186792,97.518224,446.0,0,137.0,4.58,8.0,Datar/Landai (<5°),True
+12.04.21.2011,Loloana'a,Botomuzoi,1.207748,97.535005,339.0,0,152.0,10.78,19.0,Bergelombang (5°-12°),True
+12.04.21.2012,Ononamolo Talafu,Botomuzoi,1.186497,97.504876,701.0,0,202.0,5.34,9.3,Bergelombang (5°-12°),True
+12.04.21.2013,Sisobahili Dola,Botomuzoi,1.133754,97.57694,375.0,0,249.0,9.34,16.4,Bergelombang (5°-12°),True
+12.04.21.2014,Banua Sibohou Botomuzoi,Botomuzoi,1.163813,97.528129,356.0,0,116.0,12.06,21.4,Curam/Berbukit (>12°),False
+12.04.21.2015,Mohili Berua Botomuzoi,Botomuzoi,1.157118,97.563217,353.0,0,253.0,4.29,7.5,Datar/Landai (<5°),True
+12.04.21.2016,Tetehosi Botomuzoi,Botomuzoi,1.207839,97.555297,281.0,0,157.0,6.96,12.2,Bergelombang (5°-12°),True
+12.04.21.2017,Talafu,Botomuzoi,1.182931,97.497495,835.0,0,208.0,5.74,10.0,Bergelombang (5°-12°),True
+12.04.21.2018,Ola Nori,Botomuzoi,1.160218,97.496026,447.0,0,129.0,8.42,14.8,Bergelombang (5°-12°),True
+12.04.27.2001,Orahili,Ulugawo,0.996389,97.735348,286.0,0,116.0,6.26,11.0,Bergelombang (5°-12°),True
+12.04.27.2002,Hiliweto Gela,Ulugawo,1.001219,97.709945,354.0,0,367.0,15.49,27.7,Curam/Berbukit (>12°),False
+12.04.27.2003,Lawa-lawa Luo,Ulugawo,1.008282,97.72467,473.0,0,173.0,9.96,17.6,Bergelombang (5°-12°),True
+12.04.27.2004,Hilimbowo,Ulugawo,0.95371,97.708647,1356.0,0,318.0,20.95,38.3,Curam/Berbukit (>12°),False
+12.04.27.2005,Hilibadalu,Ulugawo,0.9618,97.702749,491.0,0,362.0,11.62,20.6,Bergelombang (5°-12°),True
+12.04.27.2006,Fatodano,Ulugawo,0.965167,97.721196,1024.0,0,225.0,11.75,20.8,Bergelombang (5°-12°),True
+12.04.27.2007,Fahandrona,Ulugawo,0.981584,97.725532,914.0,0,308.0,15.22,27.2,Curam/Berbukit (>12°),False
+12.04.27.2008,Onodalinga,Ulugawo,0.986356,97.732201,519.0,0,139.0,9.65,17.0,Bergelombang (5°-12°),True
+12.04.27.2009,Holi,Ulugawo,0.985627,97.708226,1295.0,1,267.0,12.69,22.5,Curam/Berbukit (>12°),False
+12.04.27.2010,Sisobahili Ulugawo,Ulugawo,0.978537,97.700903,721.0,0,375.0,12.9,22.9,Curam/Berbukit (>12°),False
+12.04.27.2011,Sifaoroasi Ulugawo,Ulugawo,0.988391,97.695795,1046.0,0,346.0,23.98,44.5,Curam/Berbukit (>12°),False
+12.04.27.2012,Mohili,Ulugawo,0.958385,97.744224,670.0,0,430.0,15.76,28.2,Curam/Berbukit (>12°),False
+12.04.27.2013,Hiligafoa,Ulugawo,0.982333,97.754234,600.0,0,329.0,11.75,20.8,Bergelombang (5°-12°),True
+12.04.27.2014,Sisarahili Soroma'asi,Ulugawo,0.967563,97.73302,484.0,0,381.0,12.01,21.3,Curam/Berbukit (>12°),False
+12.04.28.2001,Balodano,Ma'u,1.036804,97.625832,567.0,0,336.0,9.16,16.1,Bergelombang (5°-12°),True
+12.04.28.2002,Lewuoguru II,Ma'u,1.018009,97.638392,599.0,0,408.0,19.09,34.6,Curam/Berbukit (>12°),False
+12.04.28.2003,Sihare'o III,Ma'u,1.057414,97.654286,982.0,0,350.0,10.66,18.8,Bergelombang (5°-12°),True
+12.04.28.2004,Sisarahili Ma'u,Ma'u,1.036518,97.644408,1313.0,0,224.0,10.22,18.0,Bergelombang (5°-12°),True
+12.04.28.2005,Lasara Siwalubanua,Ma'u,1.055986,97.633979,2095.0,1,248.0,5.89,10.3,Bergelombang (5°-12°),False
+12.04.28.2006,Tuhemberua,Ma'u,1.078996,97.623722,844.0,0,172.0,2.72,4.7,Datar/Landai (<5°),True
+12.04.28.2007,Atualuo,Ma'u,1.070057,97.629414,632.0,0,260.0,2.02,3.5,Datar/Landai (<5°),True
+12.04.28.2008,Lewa-lewa,Ma'u,1.082577,97.643639,1158.0,0,247.0,9.03,15.9,Bergelombang (5°-12°),True
+12.04.28.2009,Dekha,Ma'u,1.082813,97.664867,1129.0,0,152.0,10.51,18.6,Bergelombang (5°-12°),True
+12.04.28.2010,Sihare'o III Bawosalo'o Berua,Ma'u,1.054861,97.649096,449.0,0,345.0,20.6,37.6,Curam/Berbukit (>12°),False
+12.04.28.2011,Sihare'o III Hilibadalu,Ma'u,1.058721,97.660404,482.0,0,230.0,8.85,15.6,Bergelombang (5°-12°),True
+12.04.29.2001,Sisobawino I,Somolo-molo,1.015243,97.651654,304.0,0,302.0,14.62,26.1,Curam/Berbukit (>12°),False
+12.04.29.2002,I'odano,Somolo-molo,1.032718,97.665029,491.0,0,174.0,4.57,8.0,Datar/Landai (<5°),True
+12.04.29.2003,Huno,Somolo-molo,1.035719,97.680481,397.0,0,353.0,3.43,6.0,Datar/Landai (<5°),True
+12.04.29.2004,Sisaratandrawa,Somolo-molo,1.021428,97.693844,352.0,0,433.0,10.92,19.3,Bergelombang (5°-12°),True
+12.04.29.2005,Somolo-molo,Somolo-molo,1.04911,97.689721,894.0,0,104.0,5.06,8.9,Bergelombang (5°-12°),True
+12.04.29.2006,Lewuoguru I,Somolo-molo,1.048264,97.666083,726.0,1,218.0,16.21,29.1,Curam/Berbukit (>12°),False
+12.04.29.2007,Sifaoroasi,Somolo-molo,1.056882,97.69134,361.0,0,84.0,0.86,1.5,Datar/Landai (<5°),True
+12.04.29.2008,Lewuombanua,Somolo-molo,1.017992,97.657135,1294.0,0,299.0,9.41,16.6,Bergelombang (5°-12°),True
+12.04.29.2009,Hiligodu Somolo-Molo,Somolo-molo,1.041092,97.703635,563.0,0,233.0,5.89,10.3,Bergelombang (5°-12°),True
+12.04.29.2010,Hilimborodano,Somolo-molo,1.063568,97.67658,492.0,0,209.0,13.01,23.1,Curam/Berbukit (>12°),False
+12.04.29.2011,So'ewali,Somolo-molo,1.008097,97.675132,611.0,0,350.0,10.48,18.5,Bergelombang (5°-12°),True
+12.04.35.2001,Tuhembuasi,Sogae'adu,1.050607,97.757779,1368.0,0,41.0,4.45,7.8,Datar/Landai (<5°),True
+12.04.35.2002,Hilibadalu,Sogae'adu,1.062819,97.753264,1253.0,0,36.0,5.86,10.3,Bergelombang (5°-12°),True
+12.04.35.2003,La'uri,Sogae'adu,1.0752,97.756708,1339.0,1,32.0,1.18,2.1,Datar/Landai (<5°),False
+12.04.35.2004,Hilimbana,Sogae'adu,1.105612,97.76204,741.0,0,25.0,1.43,2.5,Datar/Landai (<5°),True
+12.04.35.2005,Saitagaramba,Sogae'adu,1.083793,97.71331,986.0,0,258.0,4.52,7.9,Datar/Landai (<5°),True
+12.04.35.2006,Sogae'adu,Sogae'adu,1.102451,97.75861,755.0,0,19.0,0.64,1.1,Datar/Landai (<5°),True
+12.04.35.2007,Baruzo,Sogae'adu,1.103463,97.73397,808.0,0,22.0,0.64,1.1,Datar/Landai (<5°),True
+12.04.35.2008,Tulumbaho,Sogae'adu,1.083672,97.733046,1395.0,0,101.0,5.25,9.2,Bergelombang (5°-12°),True
+12.04.35.2009,Sisarahili Sogae'adu,Sogae'adu,1.070341,97.729027,1184.0,0,58.0,8.37,14.7,Bergelombang (5°-12°),True
+12.04.35.2010,We'a-we'a,Sogae'adu,1.098905,97.738868,640.0,0,31.0,1.83,3.2,Datar/Landai (<5°),True
+12.04.35.2011,Sihare'o Sogae'adu,Sogae'adu,1.071837,97.700088,1101.0,0,115.0,6.66,11.7,Bergelombang (5°-12°),True

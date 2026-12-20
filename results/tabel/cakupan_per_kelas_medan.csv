@@ -1,0 +1,37 @@
+Model,S (km),Solusi,Kelas Medan,Jumlah desa,Penduduk,Desa terlayani (eksisting),Desa terlayani (solusi),Cakupan eksisting (%),Cakupan solusi (%),Tambahan (pp),Puskesmas baru
+Datar,3,A (Cakupan Maks),Bergelombang (5°-12°),62,51026,29,48,47.77,81.46,33.69,3
+Datar,3,A (Cakupan Maks),Curam/Berbukit (>12°),31,25697,12,24,32.63,81.11,48.48,1
+Datar,3,A (Cakupan Maks),Datar/Landai (<5°),77,71971,27,57,36.68,79.97,43.29,8
+Datar,3,K (Kompromi),Bergelombang (5°-12°),62,51026,29,35,47.77,60.92,13.15,3
+Datar,3,K (Kompromi),Curam/Berbukit (>12°),31,25697,12,16,32.63,59.08,26.44,3
+Datar,3,K (Kompromi),Datar/Landai (<5°),77,71971,27,56,36.68,77.5,40.82,6
+Datar,3,B (Jarak Minimal),Bergelombang (5°-12°),62,51026,29,35,47.77,57.7,9.93,5
+Datar,3,B (Jarak Minimal),Curam/Berbukit (>12°),31,25697,12,15,32.63,46.88,14.25,3
+Datar,3,B (Jarak Minimal),Datar/Landai (<5°),77,71971,27,36,36.68,47.85,11.17,4
+Datar,5,A (Cakupan Maks),Bergelombang (5°-12°),62,51026,50,62,78.43,100.0,21.57,4
+Datar,5,A (Cakupan Maks),Curam/Berbukit (>12°),31,25697,23,31,69.39,100.0,30.61,2
+Datar,5,A (Cakupan Maks),Datar/Landai (<5°),77,71971,48,77,66.78,100.0,33.22,6
+Datar,5,K (Kompromi),Bergelombang (5°-12°),62,51026,50,53,78.43,85.12,6.69,4
+Datar,5,K (Kompromi),Curam/Berbukit (>12°),31,25697,23,26,69.39,81.49,12.1,0
+Datar,5,K (Kompromi),Datar/Landai (<5°),77,71971,48,72,66.78,94.98,28.2,8
+Datar,5,B (Jarak Minimal),Bergelombang (5°-12°),62,51026,50,51,78.43,79.21,0.78,5
+Datar,5,B (Jarak Minimal),Curam/Berbukit (>12°),31,25697,23,24,69.39,72.0,2.61,1
+Datar,5,B (Jarak Minimal),Datar/Landai (<5°),77,71971,48,52,66.78,72.24,5.46,6
+Topografi,3,A (Cakupan Maks),Bergelombang (5°-12°),62,51026,26,39,44.55,68.83,24.28,3
+Topografi,3,A (Cakupan Maks),Curam/Berbukit (>12°),31,25697,12,20,32.63,69.83,37.19,0
+Topografi,3,A (Cakupan Maks),Datar/Landai (<5°),77,71971,26,58,36.18,81.13,44.95,9
+Topografi,3,K (Kompromi),Bergelombang (5°-12°),62,51026,26,32,44.55,57.95,13.41,3
+Topografi,3,K (Kompromi),Curam/Berbukit (>12°),31,25697,12,14,32.63,40.54,7.91,0
+Topografi,3,K (Kompromi),Datar/Landai (<5°),77,71971,26,55,36.18,78.24,42.07,9
+Topografi,3,B (Jarak Minimal),Bergelombang (5°-12°),62,51026,26,32,44.55,54.69,10.14,8
+Topografi,3,B (Jarak Minimal),Curam/Berbukit (>12°),31,25697,12,14,32.63,35.65,3.02,0
+Topografi,3,B (Jarak Minimal),Datar/Landai (<5°),77,71971,26,33,36.18,44.22,8.05,4
+Topografi,5,A (Cakupan Maks),Bergelombang (5°-12°),62,51026,47,62,73.19,100.0,26.81,6
+Topografi,5,A (Cakupan Maks),Curam/Berbukit (>12°),31,25697,22,31,62.05,100.0,37.95,0
+Topografi,5,A (Cakupan Maks),Datar/Landai (<5°),77,71971,48,77,66.78,100.0,33.22,6
+Topografi,5,K (Kompromi),Bergelombang (5°-12°),62,51026,47,55,73.19,88.35,15.17,3
+Topografi,5,K (Kompromi),Curam/Berbukit (>12°),31,25697,22,25,62.05,76.7,14.65,0
+Topografi,5,K (Kompromi),Datar/Landai (<5°),77,71971,48,74,66.78,96.76,29.98,9
+Topografi,5,B (Jarak Minimal),Bergelombang (5°-12°),62,51026,47,50,73.19,78.83,5.64,7
+Topografi,5,B (Jarak Minimal),Curam/Berbukit (>12°),31,25697,22,24,62.05,72.0,9.94,0
+Topografi,5,B (Jarak Minimal),Datar/Landai (<5°),77,71971,48,52,66.78,72.24,5.46,5
